@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    
+    <script>
+        // berikan tanda = "" pada value agar nilai pada value tersebut menjadi default
+        function person(languange = "", age = ""){
+            if(languange == ""){
+                console.error("languange is required")
+            } else {
+                console.log(languange, age)
+            }
+
+            if(age == ""){
+                console.error("age is required")
+            } else {
+                console.log(languange, age)
+            }
+        }
+
+        // cara memanggil nama fungsinya
+        person()
+    </script>
+</body>
+</html>

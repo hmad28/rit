@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: white;
+        }
+        .red{
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+        }
+        .green{
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+        }
+        .blue{
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+        }
+        .purple{
+            background-color: purple;
+            color: white;
+            padding: 10px 20px;
+        }
+        .yellow{
+            background-color: yellow;
+            color: white;
+            padding: 10px 20px;
+        }
+        .pink{
+            background-color: pink;
+            color: white;
+            padding: 10px 20px;
+        }
+        .orange{
+            background-color: orange;
+            color: white;
+            padding: 10px 20px;
+        }
+        
+    </style>
+</head>
+<body>
+    <button class="red">red</button>
+    <button class="green">green</button>
+    <button class="blue">blue</button>
+    <button class="purple">purple</button>
+    <button class="yellow">yellow</button>
+    <button class="pink">pink</button>
+    <button class="orange">orange</button>
+
+    <script>
+        // buat array "red", "green", "blue", "purple", "yellow", "pink", "orange"
+        // cetak buttom sesuai dgn warna array
+        // ketik butoon diklik, maka warna latar berubah sesuai warna button yg diklik 
+
+        let color = ["red", "green", "blue", "purple", "yellow", "pink", "orange"]
+
+        document.querySelector(".red").addEventListener("click", function(){
+            color["red"] = document.querySelector("body").style.backgroundColor = "red"
+        })
+        document.querySelector(".green").addEventListener("click", function(){
+            color["green"] = document.querySelector("body").style.backgroundColor = "green"
+        })
+        document.querySelector(".blue").addEventListener("click", function(){
+            color["blue"] = document.querySelector("body").style.backgroundColor = "blue"
+        })
+        document.querySelector(".purple").addEventListener("click", function(){
+            color["purple"] = document.querySelector("body").style.backgroundColor = "purple"
+        })
+        document.querySelector(".yellow").addEventListener("click", function(){
+            color["yellow"] = document.querySelector("body").style.backgroundColor = "yellow"
+        })
+        document.querySelector(".pink").addEventListener("click", function(){
+            color["pink"] = document.querySelector("body").style.backgroundColor = "pink"
+        })
+        document.querySelector(".orange").addEventListener("click", function(){
+            color["orange"] = document.querySelector("body").style.backgroundColor = "orange"
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+ini buat catatan dasar php dan mysql
+sql (structured query languange)
+
+-------------------------------------------------------------------------------------------------
+
+
+step 1 : download dan install xampp
+
+step 2 : buka cmd, jika ingin menghubungkan ke python, ketik "pip install mysql-connector-python".
+
+step 3 : ketik "php -v". jika tidak bisa maka edit environment varibelnya dan tambah php
+
+step 4 : ketik "mysql -u root -p". jika tidak bisa maka edit environment varibelnya dan tambah mysql
+
+step 5 : jika step 4 berhasil, buka xampp dan start mysql, lalu ketik passwordnya (jika ada, jika gk ada klik enter)
+
+step 6 : jika step 5 berhasil, ketik "SHOW DATABASES;" (jgn lupa pake huruf kapital! dan kasih titik koma) untuk melihat database yg sudah ada
+
+step 7 : ketik "CREATE DATABASE nama_databasenya;" untuk membuat database
+
+step 8 : jika mau menghapus ketik "DROP DATABASE nama_databasenya;" 
+
+step 9 : jika mau masuk ke database yg kita buat, ketik "USE nama_databasenya;"
+
+step 10 : jika mau buat tabel di database, ketik "CREATE TABLE nama_tabel(kolom1 INT(11) AUTO_INCREMENT PRIMARY KEY, kolom2 VARCHAR(255) NOT NULL);"
+
+step 11 : jika mau lihat tabel dari database yg kita buat, ketik "SHOW TABLES;"
+
+step 12 : jika mau lihat isi dari tabel yg kita buat, ketik "SELECT * FROM nama_tabel;"
+
+step 13 : jika mau lihat struktur tabel yg kita buat, ketik "DESCRIBE nama_tabel;"
+
+step 14 : jika mau menambah data ke tabel yg kita buat, ketik "INSERT INTO nama_tabel (kolom) VALUES (data untuk tabel);"
+
+step 15 : jika mau lihat data urutan tertentu di tabel yg kita buat, ketik "SELECT * FROM nama_tabel WHERE kolom = data;" 
+bisa buat string "" atau tipe lain
+contoh step 15 : 
+  SELECT * FROM colors WHERE id = 1; 
+          atau 
+  SELECT * FROM colors WHERE name = "green";
+
+step 16 : jika mau melihat berapa jumlah data di tabel yg kita buat, ketik "SELECT COUNT(*) AS total FROM nama_tabel;"
+
+step 17 : jika mau lihat isi dgn huruf akhiran tertentu dari tabel yg kita buat, ketik "SELECT * FROM nama_tabel WHERE name LIKE "HURUF%";"
+ 
+step 18 : jika mau lihat isi dgn huruf awalan tertentu dari tabel yg kita buat, ketik "SELECT * FROM nama_tabel WHERE name LIKE "%HURUF";"
+
+step 19 : jika mau lihat isi dgn field tertentu dari tabel yg kita buat, ketik "SELECT fieldnya FROM nama_tabel;"
+contoh:
+  SELECT id FROM colors;
+  atau
+  SELECT name FROM colors;
+
+step 20 : jika mau lihat beberapa data dgn urutan tertentu dari tabel yg kita buat, ketik "SELECT * FROM nama_tabel WHERE id IN(angka, angka, dst);"
+
+step 21 : jika ada beberapa data dengan nama yg sama dan kalian ingin melihat mereka menjadi 1 data saja maka ketik "SELECT DISTINCT fieldnya FROM nama_tabel;"
+
+step 22 : jika mau mengurutkan data pada tabel dari A sampai Z, ketik "SELECT * FROM nama_tabel ORDER BY fieldnya ASC;"
+
+step 23 : jika mau mengurutkan data pada tabel dari Z sampai A, ketik "SELECT * FROM nama_tabel ORDER BY fieldnya DESC;"
+
+step 24 : jika mau menambah field baru, ketik "ALTER TABLE nama_tabel ADD COLUMN nama kolom VARCHAR(255) NOT NULL AFTER nama setelah field;"
+
+-- step 25 : jika mau menghapus suatu field, ketik "ALTER TABLE nama_tabel DROP COLUMN nama kolom;"
+
+step 26 : jika mau memperbarui suatu data di tabel, ketik "UPDATE nama_tabel SET nama_field="isi_field" WHERE id = nomor_id;"
+
+step 27 : jika mau menghapus beberapa data dari tabel, ketik "DELETE FROM nama_tabel WHERE nama_fieldnya IN(angka, angka, angka);"
+
+step 28 : jika mau mencari data dari tabel antara data dan data, ketik "SELECT * FROM nama_tabel WHERE fieldnya BETWEEN data_ke_brp AND data_ke_brp;"
+
+step 29 : jika mau mencari data pada tabel dgn batasan tertentu, ketik "SELECT * FROM nama_tabel LIMIT angka_brp;"
+
+step 30 : jika mau mencari data pada tabel yang tidak kosong, ketik "SELECT * FROM nama_tabel WHERE fieldnya IS NOT NULL;"
+
+step 31 : jika mau mengubah tipe kolom pada tabel, ketik "ALTER TABLE nama_tabel MODIFY COLUMN nama fieldnya BIGINT(14) NOT NULL;"
+ 
+step 32 : jika mau mengubah nama kolom pada tabel, ketik "ALTER TABLE nama_tabel CHANGE COLUMN nama_lama nama_baru tipe_data;"
+
+step 33 : jika mau menjumlahkan angka di suatu field pada tabel, ketik "select sum(total_price) as total_pendapatan from orders;"
+
+step 34 : jika mau menjumlahkan data yang berupa angka dgn 10%  pada tabel, ketik "UPDATE nama_tabel SET fieldnya = fieldnya * 1.10;"
+
+step 35 : jika mau membuat tabel dgn kolom tipe data tanggal, ketik "create table nama_tabel (nama_kolom date not null);"
+
+step 36 : jika mau melihat tanggal sekarang/hari ini, ketik " select curdate() as sekarang;"
+
+step 37 : jika mau melihat tanggal besok, ketik " select curdate() + interval 1 day as besok;"
+curdate untuk sekarang, interval untuk yg sudah lalu.
+
+step 38 : jika mau melihat tanggal kemarin, ketik "select subdate(curdate(), interval 1 day) kemarin;"
+
+step 40 : jika mau melihat tanggal hari ini, kemarin, minggu lalu, bulan lalu, tahun lalu, ketik " select curdate() as today, 
+    -> date_sub(curdate(), interval 1 day) as last_day,
+    -> date_sub(curdate(), interval 1 week) as last_week,
+    -> date_sub(curdate(), interval 1 month) as last_month,
+    -> date_sub(curdate(), interval 1 year) as last_year;"
+date_sub digunakan ketika ada 2 argumen yaitu curdate() dan interval, dan hanya bisa untuk yg sudah lalu... seperti kemarin, minggu lalu, bulan lalu, dsb.
+
+
+
+
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+nb : kalo malah tanda panah kyk gini "->", maka ketik "\c"
+AUTO_INCREMENT hanya untuk kolom id
+INT(11)
+BIGINT(>11)
+AS itu buat alias/penamman aja
+
+jika ingin keluar dari mysql teken ctrl + c
+
+fungsi * untuk memilih semua kolom di tabel
+
+# hari ini kita akan 
+
+# mungkin itu adlh nikmat yg allah cabut
+
+# naik ke puncak itu mudah
+# yg susah mempertahankannya

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="output1"></div>
+    <div id="output2"></div>
+    <div id="output3"></div>
+    <div id="output4"></div>
+    <script>
+        // object adalah sebuah struktur data yg terdiri dari pangan key dan value
+        // object memiliki ciri berbeda dari Array, array[], object{}
+
+        const programming = {
+            name: "Jacascript",
+            release: "december 04, 1993",
+            age: 28,
+            description: "front-end web and mobile developer"
+        }
+
+        // cara mengaksesnya
+        document.getElementById("output1").innerHTML = `name: ${programming.name}`
+        document.getElementById("output2").innerHTML = `release: ${programming.release}`
+        document.getElementById("output3").innerHTML = `age: ${programming.age}`
+        document.getElementById("output4").innerHTML = `description: ${programming.description}`
+
+    </script>
+</body>
+</html>

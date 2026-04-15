@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    
+    <script>
+        // buat fungsi sumOddNumbers(numbers) yg menerima array,
+        // array itu diisi dgn angka2
+        // fungsi itu menghitung jumlah seluruh angka ganjil pada array
+        // dgn for of
+        // clue: gunakan condition didalam looping untuk mengecek angkanya (ganjil atau genap)
+
+        /*
+        function sumOddNumbers(numbers){
+            numbers = [1,2,3,4,5,6,7,8,9]
+            sum = 0
+            for (const angka of numbers) {
+                if(angka % 2 != 0){
+                    console.log(angka)
+                    sum += angka
+                } else console.log("genap")
+            }
+            console.log(sum)
+        }
+        sumOddNumbers()
+        */
+
+        // jawaban yg benar
+
+        function sumOddNumbers(numbers){
+            let x = 0
+
+            for (const y of numbers) {
+                if(y % 2 != 0) x += y
+            }
+
+            return x
+        }
+
+        console.log(sumOddNumbers([1,2,3,4,5,6,7,8,9]))
+        console.log(sumOddNumbers([51,2,433,4,5,66,76,78,99]))
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <script>
+        // buat fungsi checkEligibility(age,hasID)
+        // age adalah prameter untuk usia
+        // ID adalah parameter untuk boolean apakah memiliki ktp atau tidak
+
+        // fungsi harus mengembalikan: 
+        // 1. eligible jika usia lebiih besar dari sama dgn 17 dan memiliki ID
+        // 2. not eligible jika syarat kondisi tidak terpebuhi
+
+        /*
+        function checkEligibility(age, hasID){
+            if(age >= 17) console.log("Eligible dan memiliki ID")
+            else console.log("Not Eligible")
+        }
+
+        checkEligibility(19)
+        */
+
+        // atau lebih detailnya
+
+        function checkEligibility(age, hasID){
+            if(age >= 17 && hasID) return 'Eligible'
+            else return 'Not Eligible'
+        }
+
+        console.log(checkEligibility(18, true))
+        console.log(checkEligibility(19, true))
+        console.log(checkEligibility(8, false))
+        console.log(checkEligibility(11, false))
+    </script>
+</body>
+</html>

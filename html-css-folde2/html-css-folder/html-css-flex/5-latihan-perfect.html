@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            /* untuk mendapatkan total lebar: width + padding + border adalah width */
+            /* width 100px + padding 10px + border 1px = 122px */
+            /* jika pakai box-sizing maka width 100px + padding 10px + border 1px = 100px */
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            width: max-content;
+            margin: 32px auto 0 auto;
+        }
+        .container .title {
+            display: flex;
+            align-items: end;            
+        }
+        .container .title h3 {
+            font-size: 1.7rem;
+            color: #222222;
+        }
+        .container .title a {
+            text-decoration: none;
+            color: green;
+            font-size: 1.2rem;
+            padding-left: 15px;
+            font-weight: bold;
+        }
+        .container .products {
+            margin-top: 25px;
+            display: flex;
+            gap: 20px;
+        }
+        .container .products .item {
+            width: 300px;
+            box-shadow: 0px 0px 5px 0px rgba(210, 210, 210, .5);
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+        .container .products .item img {
+            width: 100%;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+        .container .products .item .description {
+            padding: 10px;
+        }
+        .container .products .item .description .name {
+            font-size: 1.1rem;
+            color: #222222;
+        }
+        .container .products .item .description .price {
+            font-size: 1.3rem;
+            color: #222222;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .container .products .item .description .location {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+        .container .products .item .description .location .city {
+            color: #888888;
+        }
+        .container .products .item .description .location .status i {
+            color: #ffff00;
+            background-color: green;
+            padding: 5px;
+            border-radius: 50%;
+            font-size: .7rem;
+        }
+        .container .products .item .description .stats {
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+        .container .products .item .description .stats i {
+            color: #dada04;
+        }
+        .container .products .item .description .stats .star-count,
+        .container .products .item .description .stats .product-count {
+            color: #888888;
+        }
+        @media (max-width: 480px) {
+            .container {
+                margin: 16px;
+                width: 92.5%;
+            }
+            .container .title {
+                flex-direction: column;
+                align-items: start;
+            }
+            .container .title a {
+                padding-left: 0;
+            }
+            .container .products {
+                flex-direction: column;
+            }
+            .container .products .item {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <h3>Berdasarkan pencarianmu</h3>
+            <a href="#">Lihat Semua</a>
+        </div>
+        <div class="products">
+            <div class="item">
+                <img src="./images/1.jpg">
+                <div class="description">
+                    <div class="name">Rak Gantungan Jemuran Baju Stand Hanger Serbaguna</div>
+                    <div class="price">Rp 137.000</div>
+                    <div class="location">
+                        <div class="status">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <div class="city">Jakarta Selatan</div>
+                    </div>
+                    <div class="stats">
+                        <i class="fa-solid fa-star"></i>
+                        <div class="star-count">4.9</div>
+                        <div class="product-count">| 1rb+ terjual</div>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="./images/2.jpg">
+                <div class="description">
+                    <div class="name">Rak Gantungan Jemuran Baju Stand Hanger Serbaguna</div>
+                    <div class="price">Rp 137.000</div>
+                    <div class="location">
+                        <div class="status">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <div class="city">Jakarta Selatan</div>
+                    </div>
+                    <div class="stats">
+                        <i class="fa-solid fa-star"></i>
+                        <div class="star-count">4.9</div>
+                        <div class="product-count">| 1rb+ terjual</div>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="./images/3.jpg">
+                <div class="description">
+                    <div class="name">Rak Gantungan Jemuran Baju Stand Hanger Serbaguna</div>
+                    <div class="price">Rp 137.000</div>
+                    <div class="location">
+                        <div class="status">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <div class="city">Jakarta Selatan</div>
+                    </div>
+                    <div class="stats">
+                        <i class="fa-solid fa-star"></i>
+                        <div class="star-count">4.9</div>
+                        <div class="product-count">| 1rb+ terjual</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

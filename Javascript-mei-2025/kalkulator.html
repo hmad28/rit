@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: arial;
+        }
+        body {
+            padding: 10px;
+        }
+        input {
+            padding: 14px;
+            border-radius: 5px;
+            width: 100%;
+            margin-bottom: 10px;
+            border: 0;
+            background-color: rgb(240, 240, 240);
+        }
+        select {
+            padding: 10px;
+            border-radius: 5px;
+            width: 100%;
+            margin-bottom: 10px;
+        }
+        button {
+            padding: 10px;
+            border-radius: 5px;
+            width: 100%;
+            margin-bottom: 30px;
+            background-color: blue;
+            border: 0;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="masukkan angka" name="angka1">
+    <select>
+        <option value="pilih">Pilih</option>
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="/">/</option>
+        <option value="*">*</option>
+        <option value="%">%</option>
+    </select>
+    <input type="text" placeholder="masukkan angka" name="angka2">
+    <button>GO</button>
+    <div>Hasil:  <span id="output"></span></div>
+    <script>
+        let btn = document.querySelector('button')
+        
+        btn.addEventListener('click', function(){
+            let angka1 = parseInt(document.querySelector('input[name=angka1]').value)
+            let angka2 = parseInt(document.querySelector('input[name=angka2]').value)
+            let operator = document.querySelector('select').value
+            let output = document.getElementById('output')
+
+            if (operator == "+") {
+                output.innerHTML =  `${angka1} + ${angka2} = <strong>${angka1+angka2}</strong>`
+            } else if (operator == "-") {
+                output.innerHTML =  `${angka1} - ${angka2} = <strong>${angka1-angka2}</strong>`
+            } else if (operator == "/") {
+                output.innerHTML =  `${angka1} / ${angka2} = <strong>${angka1/angka2}</strong>`
+            } else if (operator == "*") {
+                output.innerHTML =  `${angka1} * ${angka2} = <strong>${angka1*angka2}</strong>`
+            } else if (operator == "%") {
+                output.innerHTML =  `${angka1} % ${angka2} = <strong>${angka1%angka2}</strong>`
+            } else {
+                output.innerHTML =  `<strong>Pilih Operator nya terlebih dahulu!</strong>`
+            }
+        })
+    </script>
+</body>
+</html>

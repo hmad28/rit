@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: arial;
+        }
+        .header {
+            display: flex;
+            padding: 30px 120px;
+            justify-content: space-between;
+            position: fixed;
+            width: 100%;
+            color: white;
+        }
+        .navbar ul{
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        .home {
+            width: 100%;
+            height: 100dvh;
+            background: url(../images/ppexelslifeofpix7974.jpg) center no-repeat;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .content {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            text-align: center;
+            color: white;
+        }
+        .garis {
+            background-color: orange;
+            width: 70px;
+            height: 2px;
+        }
+        .title {
+            font-size: 1.7rem;
+        }
+        button {
+            background-color: orange;
+            padding: 10px 20px;
+            border-radius: 50px;
+            border: 0;
+            color: white;
+        }
+        .about {
+            width: 100%;
+            height: 700px;
+            background-color: rgb(36, 36, 36);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">Hammad</div>
+            <div class="navbar">
+                <ul>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Portfolio</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+        </div>
+        <div class="home">
+            <div class="content">
+                <div class="title">
+                    <h1>Your Favorite Place for Free Bootstrap Themes</h1>
+                </div>
+                <div class="garis"></div>
+                <div class="text">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime libero suscipit atque nihil nostrum optio reiciendis harum amet nam modi.</p>
+                </div>
+                <button>FIND OUT MORE</button>
+            </div>
+        </div>
+        <div class="about">
+
+        </div>
+    </div>
+</body>
+</html>

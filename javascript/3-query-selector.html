@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Element By ID</title>
+</head>
+<body>
+    <div id="output"></div>
+    <div class="output_with_tag">Javascript</div>
+    <script>
+        // deklarasi + inisialisasi
+        var nama_lengkap = "Hammad"
+        var kota = "Bogor"
+        // mendapatkan element dgn selector id "output" dan "output_with_tag"
+        var getOutput = document.querySelector("#output")
+        var getOutputWithTag = document.querySelector(".output_with_tag")
+        // mencetak output
+        // .innerText untuk menyisipkan output
+        getOutput.innerText = nama_lengkap
+        getOutputWithTag.innerHTML = `Kota: <strong>${kota}</strong>`
+    </script>
+</body>
+</html>
+<!-- kalau queryselector untuk semuanya, tapi syaratnya harus ada tanda pada masing2, contoh :
+  -->

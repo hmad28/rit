@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://shorturl.at/Yzckq">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container my-md-5 my-3">
+        <div class="row justify-content-center">
+            <div class="col-md-5 col-10">
+                <div class="card">
+                    <div class="card-header">Shopping Cart</div>
+                    <div class="card-body">
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td class="w-50">
+                                        <input type="number" name="quantity" value="1" class="form-control" onkeyup="handlerChange()">
+                                    </td>
+                                    <td class="w-25 text-center">
+                                        x
+                                    </td>
+                                    <td class="text-end">
+                                        <span id="price">50000</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="card-footer text-end">
+                        sub total Rp.<span id="output">50000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function handlerChange(){
+            let getQuantity = document.querySelector("input[name=quantity]").value
+            let getPrice = document.querySelector("#price").textContent
+            document.querySelector("#output").innerHTML = getPrice * getQuantity
+            
+        }
+    </script>
+</body>
+</html>

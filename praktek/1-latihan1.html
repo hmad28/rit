@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100%;
+        }
+        .header{
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 50px;
+            background-color: grey;
+        }
+        .navbar{
+            display: flex;
+            gap: 30px;
+        }
+        .content{
+            width: 100%;
+            display: flex;
+            gap: 20px;
+            padding: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+        .content .img-1, .img-2{
+            width: 40%;
+        }
+        .content img{
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <img src="./images/H-ico.png" alt="">
+            </div>
+            <div class="navbar">
+                <div class="home">home</div>
+                <div class="about">about</div>
+                <div class="portofolio">portofolio</div>
+                <div class="contact">contact</div>
+            </div>
+        </div>
+        <div class="content">
+            <div class="img-1">
+                <img src="./images/hammad-bgRagunan.jpeg" alt="">
+            </div>
+            <div class="img-2">
+                <img src="./images//public-speaking.jpg" alt="">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

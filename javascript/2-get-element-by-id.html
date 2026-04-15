@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Element By ID</title>
+</head>
+<body>
+    <div id="output"></div>
+    <div id="output_with_tag">Javascript</div>
+    <div id="output_with_inner_text">Javascript</div>
+    <script>
+        // deklarasi + inisialisasi
+        var nama_lengkap = "Hammad"
+        var kota = "Bogor"
+        // mendapatkan element dgn selector id "output" dan "output_with_tag"
+        var getOutput = document.getElementById("output")
+        var getOutputWithTag = document.getElementById("output_with_tag")
+        var getOutputWithInnerText = document.getElementById("output_with_inner_text")
+        // mencetak output
+        // .innerText untuk menyisipkan output
+        getOutput.innerText = nama_lengkap
+        getOutputWithTag.innerHTML = `kota: <strong>${kota}</strong>`
+        getOutputWithInnerText.innerText = `kota: <strong>${kota}</strong>`
+    </script>
+</body>
+</html>

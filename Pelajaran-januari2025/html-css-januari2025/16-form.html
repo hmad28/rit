@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            width: 100%;
+            height: 100vh;
+            background-color: white;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px 0 grey;
+        }
+        .body {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .name {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .label {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        input {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid grey;
+        }
+        label {
+            font-weight: 550;
+        }
+        h1 {
+            color: rgb(50, 50, 255);
+            font-size: 3rem;
+        }
+        .nama {
+            width: 100%;
+        }
+        .gender {
+            display: flex;
+            gap: 20px;
+        }
+        .title {
+            display: flex;
+            align-items: center;
+            justify-content:center ;
+            flex-direction: column;
+            gap: 5px;
+            padding: 20px;
+        }
+        .submit {
+            border: 0;
+            background-color: rgb(0, 176, 0);
+            color: white;
+            font-size: 1.1rem;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>facebook</h1>
+        <form action="">
+            <div class="title">
+                <h2>Create a new account</h2>
+                <p>It's quick and easy</p>
+            </div>
+            <hr>
+            <div class="body">
+                <div class="name">
+                    <div class="label">
+                        <label for="first_name">First Name</label>
+                        <input type="text" name="first_name" placeholder="First Name" class="nama">
+                    </div>
+                    <div class="label">
+                        <label for="sur_name">Surname</label>
+                        <input type="text" name="sur_name" placeholder="Surname" class="nama">
+                    </div>
+                </div>
+                <div class="label">
+                    <label for="date_of_birth">Date of Birth</label>
+                    <input type="date" name="date_of_birth" placeholder="Date of Birth">
+                </div>
+                <div class="label">
+                    <label for="gender">Gender</label>
+                    <div class="gender">
+                        <div class="male">
+                            <input type="radio" name="gender" value="1"> Male
+                        </div>
+                        <div class="female">
+                            <input type="radio" name="gender" value="1"> Female
+                        </div>
+                    </div>
+                </div>
+                <div class="label">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" placeholder="email@domain.com">
+                </div>
+                <div class="label">
+                    <label for="password">Password</label>
+                    <input type="password" name="password" placeholder="Password">
+                </div>
+                <div class="label">
+                    <button class="submit">
+                        <a href="mailto:email1.hammad@gmail.com">Sign up</a>
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

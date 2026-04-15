@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"/>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: arial;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            background-color: rgb(245, 245, 245);
+            height: 100vh;
+        }
+        .header {
+            padding: 70px 0;
+            text-align: center;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            background-color: rgb(29, 55, 89);
+            color: white;
+        }
+        .title {
+            font-size: 1.5rem;
+        }
+        .menu ul{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+        .hero {
+            width: 100%;
+            display: flex;
+            padding: 20px 10px;
+        }
+        .content {
+            width: 75%;
+        }
+        .category-page {
+            width: 25%;
+            padding: 20px;
+        }
+        .search {
+            padding: 20px 15px;
+            position: relative;
+        }
+        .search input {
+            padding: 15px 12px;
+            width: 100%;
+            border-radius: 4px;
+            border: 1px solid rgb(203, 203, 203);
+        }
+        .search button {
+            position: absolute;
+            top: 26px;
+            right: 22px;
+            padding: 10px 16px;
+            color: white;
+            background-color: rgb(36, 36, 195);
+            border: 0;
+            border-radius: 4px;
+        }
+        .blog {
+            padding: 0px 15px;
+            width: 100%;
+            display: flex;
+            gap: 30px;
+        }
+        .card {
+            width: calc(100%/2);
+        }
+        .image {
+            position: relative;
+        }
+        .image img{
+            width: 100%;
+            border-radius: 8px;
+        }
+        .marketing {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            padding: 5px 8px;
+            border-radius: 8px;
+            background-color:rgb(3, 212, 142);
+            color: white;
+            font-size: .8rem;
+        }
+        .text {
+            padding: 15px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .blog-title {
+            font-size: 1.6rem;
+        }
+        .description {
+            font-size: .9rem;
+            color: gray;
+        }
+        .writer-date {
+            display: flex;
+            justify-content: space-between;
+            font-size: .9rem;
+            font-weight: bold;
+        }
+        .date {
+            font-weight: normal;
+            color: gray;
+        }
+        .category {
+            background-color: white;
+            padding: 30px 20px;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 1px 1px 5px 2px rgb(212, 212, 212);
+            gap: 15px;
+        }
+        .category-title {
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+        .category-content {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .category-list {
+            display: flex;
+            justify-content: space-between;
+            font-size: .9rem;
+            color: rgb(114, 114, 114);
+        }
+        .category-name {
+            color: rgb(59, 59, 165);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="title">
+                <h1>Artikel Terbaru 2025</h1>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li style="list-style: none;">Beranda</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+        </div>
+        <div class="hero">
+            <div class="content">
+                <div class="search">
+                    <input type="text" placeholder="Find your article ...">
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <div class="blog">
+                    <div class="card">
+                        <div class="image">
+                            <img src="./images/gambar.jpg" alt="">
+                            <div class="marketing">Marketing</div>
+                        </div>
+                        <div class="text">
+                            <h1 class="blog-title">Apa itu Produk Digital dan Bagaimana Cara Menjualnya?</h1>
+                            <div class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores, exercitationem amet! At ad vero laudantium, dolorum odio eum dicta error ...</div>
+                            <div class="writer-date">
+                                <div class="writer">Aulia Rahmah Alhafidz</div>
+                                <div class="date">30 April 2025</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="./images/gambar.jpg" alt="">
+                            <div class="marketing">Marketing</div>
+                        </div>
+                        <div class="text">
+                            <h1 class="blog-title">Apa itu Produk Digital dan Bagaimana Cara Menjualnya?</h1>
+                            <div class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores, exercitationem amet! At ad vero laudantium, dolorum odio eum dicta error ...</div>
+                            <div class="writer-date">
+                                <div class="writer">Aulia Rahmah Alhafidz</div>
+                                <div class="date">30 April 2025</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="category-page">
+                <div class="category">
+                    <div class="category-title">Category</div>
+                    <div class="category-content">
+                        <div class="category-list">
+                            <div class="category-name">Website</div>
+                            <div class="total">(3024)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Marketing</div>
+                            <div class="total">(188)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Teknologi</div>
+                            <div class="total">(628)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Artikel Bebas</div>
+                            <div class="total">(969)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Desain</div>
+                            <div class="total">(1295)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Database</div>
+                            <div class="total">(1)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Flutter</div>
+                            <div class="total">(2)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Video Editing</div>
+                            <div class="total">(10)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Laravel 11</div>
+                            <div class="total">(1)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">IOS</div>
+                            <div class="total">(1)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Python</div>
+                            <div class="total">(1)</div>
+                        </div>
+                        <div class="category-list">
+                            <div class="category-name">Video Tutorial</div>
+                            <div class="total">(1)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

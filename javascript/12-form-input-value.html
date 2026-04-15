@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Input Value</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body {font-family: Arial, Helvetica, sans-serif;
+        }
+        form{
+            background-color: antiquewhite; 
+            padding: 20px;
+            border-radius: 5px;
+        }
+        input[name=username]{
+            padding: 10px;
+            width: 100%;
+            border: 0;
+            box-direction: 0;
+            background-color: darkolivegreen;
+            color: white;
+            display: block;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        input[name=username]::placeholder{
+            color: white;
+        }
+        button[type=submit] {
+            padding: 10px;
+            width: 30%;
+            border: 0;
+
+            background-color: darkblue;
+            color: white;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <form onsubmit="return getUsername()"> 
+        <input type="text" name="username" placeholder="Username">
+        <button type="submit">Get Username</button>
+    </form>
+    <script>
+        // fungsi adalah sekumpulan baris program
+        function getUsername(){
+            // mendapatkan element sekaligus nilainya
+            let getValueUsername = document.querySelector("input[name=username]").value
+            // mencetak dengan alert
+            alert(getValueUsername)
+            // mencegah halaman agar tidak melakukan submit dan refresh
+            return false
+        }
+    </script>
+</body>
+</html>

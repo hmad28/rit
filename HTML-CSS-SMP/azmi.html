@@ -1,0 +1,531 @@
+<!-- 
+    1 konsep container
+    2 konsep semantic element: u/ memudahkan SEO (Search engine optimizer - agar di search google paling atas - kalau di google paling atas jadi cuan, karena pesaing bisnisnya posisinya dibawah, kalau di bawah harus scroll dulu, harus gerakin mouse lebih banyak, dan terlihat lebih professional)
+    3 margin inline = margin left & right, bisa diisi 2 value, kalau atas bawah block
+    4 header title
+    5 span 
+    6 header navigation, nav
+    7 anchor element
+    8 supaya posisi header navigation ga atas bawah, header kita buat display flex, agar semua anak cucu header jadi sejajar kiri kanan
+    9 justify content di header itu untuk menjauhkan kiri kanan hanya untuk anak kandungnya 
+    10 supaya header navigation ga nyangkut dikasih align items center, tp wajib ada display flex, karena itu a/ syarat
+    11 supaya a nya gak nempel, ibunya (header navigation kita kasih gap)
+    12 tambahin icon menu sama close di header sebagai anak kandung,lalu dihilangkan dengan display-none
+
+    urusan header, navbar sudah khatam alhamdulillah untuk tampilan desktop (komputer / laptop, >= 1024px)
+
+    hero section (section = bagian)
+    13 wrapper (bungkus)
+    14 membagi section menjadi 2 bagian dengan width 50%
+
+    15 menampilkan gambar di website
+    16 mengatur posisi anak agar ditengah secara horizontal dengan justify content center, kalau atas bawah dengan align items center, keduanya wajib dengan syarat digandengkan dengan display flex
+    17 menampilkan h1 di wrapper main
+    18 menampilkan p di wrapper main
+    19 menampilkan buttons 
+    20 border button
+    21 bg color button
+    22 border radius button
+    23 menyelipkan icon di button
+    24 mengatur posisi icon dan span didalam button
+    25 keutamaan font-size rem daripada px
+    26 padding button
+    27 mengatur jarak antar button
+    28 mengatur jarak vertikal antar elemen 
+    
+    section dengan layout flex 2 bagian sudah tamat
+    yg non responsive, alhamdulillah
+
+    29 media query
+    30 patokan menentukan angka di media query
+    31 mengatur header navigation dengan display none
+    32 mengatur layout bawaan kiri kanan menjadi responsive atas bawah, 
+    33 mengatur ukuran gambar pada keadaan responsive
+
+    34 menganalisa properti bawaan desktop yang harus disesuaikan dengan layar tablet/mobile, (misalnya width. font-size, text-align, margin container)
+    35 menganalisa ukuran elemen yang menjadi child (case header title sbg anak header yg akan di kondisikan ukuran nya di tampilan mobile)
+    1.header,aside img, main h1, main p, buttons
+    36 mengempeskan margin atas bawah tiap elemen agar elemen-elemen hero section dapat terlihat pada tampilan mobile dengan menggunakan margin-block 0
+    37 setelah mereset margin, mengatur margin top dan bottom tiap elemen hero section agar terlihat lebih estetik di tampilan mobile
+
+    1. sebutkan 3 atau > properti css bawaan desktop yang harus disesuaikan dengan tampilan mobile
+    2. sebutkan yg mana selector, properti, dan value pada css berikut:
+    .wrapper main{
+        display:flex;
+    }
+    3.properti yg digunakan u/ mereset jarak atas bawah antar elemen a/ ....
+    4.setelah margin vertikal direset, agar tampilan lebih estetik kita atur margin.... dan margin ... dari tiap elemen yg dibutuhkan.
+
+    38 mengambil font dari google font
+    39 cara import dari google fonts
+    40 cara mengganti font-family
+    41 mengatur ukuran dengan clamp
+    42 menampilkan nav button di tampilan mobile
+
+    1. angka awal pada argumen clamp digunakan untuk menentukan value .... (terkecil/terbesar)
+2. link google font yg kita import disematkan .... style CSS (didalam/diluar)
+3. properti CSS yg digunakan u/ mengubah jenis teks adalah ...
+4. properti yg digunakan u/ menampilkan atau menyembunyikan elemen
+5. shortcut u/ masking image di figma adalah ...
+6. 1 properti margin yang mengatur atas dan bawah adalah ...
+7. properti elemen a agar tidak memiliki garis bawah bawaan ... 
+
+install windows 11 from usb
+
+    43 shortcut kecilin semua:
+        ctrl K , ctrl 0
+    43 lebarin semua:
+        ctrl k , ctrl j
+    44 text-align g butuh display flex
+    
+    45 selector u/ memilih seluruh elemen = *
+    46 kenapa dipakai, karena h1-h6 , masing" punya margin yg membuat sulit u/ diatur, sehingga harus direset dengan margin 0
+    47 mereset margin elemen html supaya tidak muncul margin bawaan yang membuat desain berantakan
+    48 scroll behaviour smooth , agar scroll effect tidak berpindah tiba-tiba
+
+
+    1. properti css yg digunakan agar scroll effect tidak pindah tiba-tiba ...
+2. sebutkan 3 elemen yg memiliki margin bawaan 
+3. selector yang digunakan u/ memilih seluruh elemen ...
+4. mereset margin untuk membuang margin bawaan dengan margin: ...
+=
+
+    49 troubleshooting laptop:
+        mengetahui jenis laptop u/ cari driver = win+R , dxdiag terus enter
+        di bagian system model cari di google driver nya sesuai os 
+    50 reusable class u/ struktur coding html yg efisien
+    51 container versi display grid u/ menampilkan beberapa cards
+    52 menggunakan elemen article u/ membuat card
+    53 komponen modal dalam website, u/ menampilkan tampilan pop-up 
+
+1. reusable class digunakan u/ menghemat waktu pemrograman, karena class tersebut suatu elemen memiliki > ... class (jawabannya angka)
+2. troubleshoot laptop u/ mengetahui jenis laptop buka menu run dengan shortcut ... + ... lalu ketik .... lalu enter.
+3. display ... sangat cocok u/ section yg menampilkan > 5 object
+4. card yg dibuat pada sesi ini dengan elemen ...
+5. komponen website yg tampil secara pop-up dikenal juga dengan nama ...
+    
+    54 tidak pura pura sakit mental juara
+    55 Allah melindungi jiwa antum hari ini
+    56 meneliti typo sebelum bilang iya ke ana
+    57 meneliti posisi penutup elemen
+        bisa jadi keapus
+        bisa jd masih diatas
+    58 melakukan debugging dengan teknik memotong bagian coding yg dicurigai bermasalah
+    59 senantiasa meminta meminta pertolongan Allah agar diberikan kekuatan mental, menyadari ibadah agar Allah berikan pahala
+    60 debugging: memperbaiki coding yg error
+
+
+    1. memperbaiki coding yg error disebut ...
+    2. diantara sebab perlunya debugging a/ ....
+    3. sebab lain adalah ... pembuka dan ... penutup yg harus diperhatikan pada suatu elemen
+    4. diantara teknik debugging yaitu ... bagian coding yg dicurigai bermasalah
+
+-->
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review 1-10</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Expanded+One&display=swap');
+        *{
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+        /* 
+        reusable class: 
+        memperkenalkan beberapa class dalam 1 elemen:
+            faidah 1:
+                tidak perlu ketik ulang properti 
+                    walaupun simpel misal display flex + tab 
+                hemat waktu
+                hemat tenaga
+                hemat pikiran
+                minim stress
+        */
+        .grid{
+            display: grid;
+        }
+        .flex{
+            display: flex;
+        }
+        h1,h2{
+            font-family: "EB Garamond", serif;
+            /* font-family: "Special Gothic Expanded One", sans-serif; */
+            /* font-family: "Montserrat", sans-serif; */
+        }
+        p{
+            /* font-family: Helvetica; */
+            font-family: Arial;            
+            /* font-family: "Montserrat", sans-serif; */
+        }
+        span{
+            font-family: "EB Garamond", serif;
+            /* font-family: "Special Gothic Expanded One", sans-serif; */
+        }
+        a{
+            text-decoration: none;
+        }
+        .container{
+            /* background-color: tomato; */
+            margin-inline: 40px;
+            /* margin-block: 30px; */
+        }
+        .header{
+            /* display: flex; */
+            justify-content: space-between;
+            /* background-color: blue; */
+            position: fixed;
+            width: 94%;
+            z-index: 10;
+        }
+        .header_title span{
+            margin-right: 5px;
+        }
+        .header_navigation{
+            display: flex;
+            align-items: center; 
+            gap: 30px;
+        }
+        .header_navigation a{
+            color: black;
+        }
+        .header .fa-bars,
+        .header .fa-circle-xmark{
+            display: none;
+        }
+        .wrapper{
+            /* background-color: crimson; */
+            display: flex;
+        }
+        .wrapper aside{
+            /* background-color: purple; */
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .wrapper aside img{
+            height: 300px;
+        }
+        .wrapper main{
+            width: 50%;
+        }
+        main h1{
+            margin-top: 50px;
+            font-size: clamp(25px,3vw,32px);
+            /* font-size: 32px;
+            font-size: 25px; */
+        }
+        main .buttons{
+            /* background-color: aqua; */
+            display: flex;
+            margin-top: 50px;
+            /* justify-content: space-between; */
+        }
+        .buttons button{
+            font-size: 0.9375rem;
+            border: 2px solid;
+            cursor: pointer;  
+            border-radius: 8px;
+            padding: 6px 20px; 
+        }
+        .buttons .hire_me{
+            margin-right: 50px;
+            background-color: brown;
+        }
+        section{
+            padding-top: 30px;
+        }
+        .section_title, 
+        .section_detail{
+            text-align: center;
+        }
+        .work_section{
+            background-color: yellow;
+        }
+        .work_container{
+            justify-content: center;
+            /* background-color: tomato; */
+        }
+        .work_card{
+            background-color: aqua;
+            border-radius: 1rem;
+            overflow: hidden;
+            /* overfolow biar borr ny
+            keliatan */
+            position: relative;
+            /* posre biar modal nya bisa 
+            didepan */
+        }
+        .work_card img{
+            width: 100%;
+        }
+        .work_modal{
+            cursor: pointer;
+        position: absolute;
+        /* posab biar modal nya didepan
+        card */
+        width: 100%;
+        height: 100%;
+        /* bottom: 0; */
+        bottom: -100%;
+        left: 0;
+        backdrop-filter: blur(4px);
+        background: linear-gradient(180deg,rgba(232, 30, 30, 0.75) 0%, rgba(164, 68, 51, 0.5) 53%, rgba(177, 90, 64, 0.25) 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: bottom .7s;
+
+        }
+        .work_card:hover .work_modal{
+            bottom: 0;
+        }
+        .about_section{
+            background-color: yellow;
+        }
+        .contact_section{
+            background-color: aqua;
+        }
+        .work_desc{
+            color: chocolate;
+        }
+        .scrollup{
+            position: fixed;
+            /* biar posisi ga bergantung siapapun */
+            right: 0.5rem;
+            bottom: 2.5rem;
+            background-color: rgb(127, 101, 160);
+            color: #d6ec0f;
+            padding: 15px;
+            border-radius: .5rem;
+            font-size: 1.3rem;
+            background: linear-gradient(180deg,rgba(232, 30, 30, 0.75) 0%, rgba(164, 68, 51, 0.5) 53%, rgba(177, 90, 64, 0.25) 100%);
+            box-shadow: 10px   ;
+        }
+
+        @media screen and (max-width:1017px){
+            .container{
+                /* background-color: rgb(133, 128, 128); */
+                margin: 0;
+            }
+            header{
+                /* margin-block: 0; */
+                padding-block: 0;
+            }
+            .header_title{
+                font-size: 20px;
+                /* background-color: blue; */
+                margin-block: 0;
+            }
+            .header_navigation{
+                display: none;
+            }
+            .header .fa-bars{
+                display: block;
+                font-size: 30px;
+            }
+            .wrapper{
+                flex-direction: column;
+            }
+            .wrapper aside{
+                width: 100%;
+            }
+            .wrapper aside img{
+                /* height: 200px;   */
+                height: clamp(200px,50vw,300px);
+            }
+            .wrapper main{
+                /* display: flex;
+                align-items: center; */
+                width: 100%;
+            }
+            .wrapper main h1{
+                /* font-size: 25px; */
+                text-align: center;
+                /* margin-block: 0; */
+                margin-top: 0px;
+                margin-bottom: 10px;
+                line-height: 1.1;
+
+
+            }
+            .wrapper main p{
+                text-align: center;
+                /* margin-block: 0; */
+                margin-top: 0;
+                margin-bottom: 15px;
+                font-size: 15px;
+            }
+            .wrapper main .buttons{
+                margin-block: 0;
+                justify-content: center;
+            }
+            .buttons .hire_me{
+                margin-right: 25px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header flex">
+            <h2 class="header_title">
+                <span>Azmi</span>
+                <i class="fa-brands fa-linux"></i>
+            </h2>
+            <nav class="header_navigation">
+                <a href="">Home</a>
+                <a href="#about">About</a>
+                <a href="">Work</a>
+                <a href="">Contact</a>
+            </nav>
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-solid fa-circle-xmark"></i>
+        </header>
+        <div class="wrapper">
+            <aside>
+                <img src="Hammad-profile.png">
+            </aside>
+            <main>
+                <h1>
+                    Hi, I'm ami – Crafting Websites Tailored to Your Needs
+                    <span 
+                    style="font-size: 20px;"> 
+                        🚀
+                    </span>{}
+                </h1>
+                <p>                    
+                    I’m a Fullstack Developer crafting fast, modern, and intuitive websites.Let’s bring your vision to life with a seamless web experience! 
+                </p>
+                <div class="buttons">
+                    <button class="hire_me">
+                        <span>Hire Me</span>
+                        <i class="fa-solid fa-handshake"></i>
+                    </button>
+                    <button class="my_work">
+                        <span>My Work</span>
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </button>
+                </div>
+            </main>
+        </div>
+        <section class="work_section" id="work">
+            <h2 class="section_title judul">Works</h2>
+            <h3 class="section_detail">Gallery of my projects</h3>
+            <div class="work_container grid">
+                <article class="work_card">
+                    <img src="Hammad-profile.png" alt="" class="work_img">
+                    <div class="work_modal">
+                        <!-- 
+                        modal a/ tampilan tiba-tiba
+                        -->
+                        <h3 class="work_title">Space Website</h3>
+                        <h4 class="work_desc">MABOOTY</h4>
+                        <a href="" class="gotowork_button">
+                            <span>View project</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="work_card">
+                    <img src="Hammad-profile.png" alt="" class="work_img">
+                    <div class="work_modal">
+                        <!-- 
+                        modal a/ tampilan tiba-tiba
+                        -->
+                        <h3 class="work_title">Space Website</h3>
+                        <h4 class="work_desc">MABOOTY</h4>
+                        <a href="" class="gotowork_button">
+                            <span>View project</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="work_card">
+                    <img src="project3.jpg" alt="" class="work_img">
+                    <div class="work_modal">
+                        <!-- 
+                        modal a/ tampilan tiba-tiba
+                        -->
+                        <h3 class="work_title">Space Website</h3>
+                        <h4 class="work_desc">MABOOTY</h4>
+                        <a href="" class="gotowork_button">
+                            <span>View project</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="work_card">
+                    <img src="project4.jpg" alt="" class="work_img">
+                    <div class="work_modal">
+                        <!-- 
+                        modal a/ tampilan tiba-tiba
+                        -->
+                        <h3 class="work_title">Space Website</h3>
+                        <h4 class="work_desc">MABOOTY</h4>
+                        <a href="" class="gotowork_button">
+                            <span>View project</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="work_card">
+                    <img src="project5.jpg" alt="" class="work_img">
+                    <div class="work_modal">
+                        <!-- 
+                        modal a/ tampilan tiba-tiba
+                        -->
+                        <h3 class="work_title">Space Website</h3>
+                        <h4 class="work_desc">MABOOTY</h4>
+                        <a href="" class="gotowork_button">
+                            <span>View project</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+               <article class="work_card">
+                 </article>
+                    <img src="project6.jpg" alt="" class="work_img">
+                    <div class="work_modal">
+                        <!-- 
+                        modal a/ tampilan tiba-tiba
+                        -->
+                        <h3 class="work_title">Space Website</h3>
+                        <h4 class="work_desc">MABOOTY</h4>
+                        <a href="" class="gotowork_button">
+                            <span>View project</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="about_section" id="about">
+            <h2 class="section_title">About Me</h2>
+            <h3 class="section_detail">Web Designer</h3> 
+        </section>
+        <section class="contact_section" id="contact">
+            <h2 class="section_title">Let's Talk</h2>
+            <h3 class="section_detail">My socials</h3>
+        </section>
+        <a href="#" class="scrollup" id="scrollup">
+            <i class="fa-solid fa-arrow-up"></i>
+        </a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For - Perulangan</title>
+    <style>
+        select {
+            border: 0;
+            padding: 10px;
+            background-color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+    <select name="tanggal">
+        
+    </select>
+    <script>
+        // let digunakan buat variabel
+        let getSelect = document.querySelector("select[name=tanggal]")
+        let setOption = "";
+
+
+        // += buat multiple atau mencetak bukan cuma satu
+        setOption += `<option value="">Pilih Tanggal</option>`;
+
+        for (let angka = 1; angka <=31; angka++) {
+            setOption += `<option value="${angka}">Tanggal ${angka}</option>`;
+        }
+        
+        getSelect.innerHTML = setOption
+    </script>
+</body>
+</html>

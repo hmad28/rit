@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text">
+    <button>Submit</button>
+    <div id="output"></div>
+    <script>
+        let btn = document.querySelector("button")
+
+        btn.addEventListener("click", function(){
+            let getInput = document.querySelector("input")
+
+            if (getInput.value.length >= 5) {
+                document.querySelector("div").innerText = "Namamu terlalu panjang"
+            } else {
+                document.querySelector("div").innerText = "Namamu terlalu pendek"
+            }
+        })
+    </script>
+</body>
+</html>

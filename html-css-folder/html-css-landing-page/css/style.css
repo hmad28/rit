@@ -1,0 +1,32 @@
+.logo {
+    width: 227px;
+    margin: 30px auto;
+}
+h1 {
+    font-family: arial;
+    text-align: center;
+}
+.img-1, .img-2, .img-3, .img-4, .img-5, .img-6{
+    width: 250px;
+    margin: 0 auto;
+}
+.img-1 img, .img-2 img, .img-3 img,.img-4 img, .img-5 img, .img-6 img{
+    width: 100%;
+}
+.mt-40 {
+    margin-top: 40px;
+}
+h3{
+    font-family: Arial;
+    text-align: center;
+}
+button {
+    background-color: red;
+    color: white;
+    padding: 15px;
+    border: 0;
+    text-transform: uppercase;
+    width: 80%;
+    margin: 0 auto;
+    display: block;
+}

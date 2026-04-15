@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <!-- font awesome adalah icon dalam format font -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        form{
+            width: 450px;
+            margin: 50px auto;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 30px;
+            background-color: #efefef;
+            position: relative;
+            border-radius: 4px;
+        }
+        .username, .password {
+            width:100%;
+            padding: 15px 15px 15px 55px;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+            font-size: 20px;
+            margin: 10px 0;
+        }
+        .submit {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            background-color: #004ce4;
+            color: white;
+            border-radius: 4px;
+            font-size: 22px;
+            margin: 10px 0;
+        }
+        .fa-envelope {
+            position: absolute;
+            color: #bbbbbb;
+            left: 50px;
+            top: 60px;
+        }
+        .fa-key {
+            position: absolute;
+            left: 50px;
+            top: 135px;
+            color: #bbbbbb;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <input type="text" class="username" placeholder="Username">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="password" class="password" placeholder="Password">
+        <i class="fa-solid fa-key"></i>
+        <input type="submit" class="submit" value="Login">
+    </form>
+</body>
+</html>

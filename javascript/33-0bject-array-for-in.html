@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="output"></div>
+    <script>
+        // object adalah sebuah struktur data yg terdiri dari pangan key dan value
+        // object memiliki ciri berbeda dari Array, array[], object{}
+
+        const person = {
+            name: "Jacascript",
+            release: "december 04, 1993",
+            age: 28,
+            description: "front-end web and mobile developer",
+            skills: ["HTML", "CSS", "Bootstrap", "Javascript"],
+        }
+
+        // cara mengaksesnya
+        let output = ""
+
+        for (const key in person) {
+            output += `${key}: ${person[key]}<br>`
+        }
+
+        document.getElementById("output").innerHTML = `${output}`
+
+    </script>
+</body>
+</html>

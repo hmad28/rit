@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            font-family: arial;
+            border-collapse: collapse;
+            width: 300px;
+        }
+        thead{
+            background-color: grey;
+        }
+        tr:nth-child(even) {
+            background-color: gainsboro;
+        }
+        th, td {
+            padding: 7px;
+            border: 1px solid #cccc;
+            text-align: left;
+        }
+        th{
+            font-size: .9rem;
+        }
+        td {
+            font-size: .8rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- buatlah sebuah array yg berisi daftar nilai siswa -->
+    <!-- 85, 40, 79, 90, 62, 55, 30, 95, 100, 75, 72, 89. -->
+    <!-- buatlah program untuk memeriksa setiap nilai didalam array -->
+    <!-- jika nilai lebih besar atau sama dengan 75 : nilainya -->
+    <!-- makaa outputnya lulus -->
+    <!-- jika nilai kurang dari 75, maka tidak lulus : angka nilainya -->
+    <table>
+        <thead>
+            <tr>
+                <th>NO</th>
+                <th>Skor</th>
+                <th>Keterangan</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script>
+        const nilai = [85, 40, 79, 90, 62, 55, 30, 95, 100, 75, 72, 89]
+        const tbody = document.querySelector("tbody")
+
+        nilai.forEach ((nilainya_array, indeksnya_array) => {
+            tbody.innerHTML += `
+            <tr>
+                <td>${indeksnya_array + 1}</td>    
+                <td>${nilainya_array}</td>    
+                <td>${nilainya_array > 75 ? "Lulus" : "Tidak Lulus"}</td> 
+            </tr>
+            `
+        })
+
+    </script>
+</body>
+</html>

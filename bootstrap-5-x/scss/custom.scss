@@ -1,0 +1,12 @@
+@import '../node_modules/bootstrap/scss/_functions';
+@import '../node_modules/bootstrap/scss/_mixins';
+@import '../node_modules/bootstrap/scss/_variables';
+
+$theme-colors: map-merge(
+    $theme-colors,
+    (
+        'purple' : #A020F0
+    )
+);
+
+@import '../node_modules/bootstrap/scss/bootstrap';

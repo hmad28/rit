@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            font-family: arial;
+        }
+    </style>
+</head>
+<body>
+    <button>Tampilkan Nama</button>
+    <div id="output"></div>
+
+    <script>
+        let tombol = document.querySelector('button')
+        let body = document.querySelector('body')
+        let output = document.getElementById('output')
+
+        tombol.addEventListener('click', function (){
+            if (body.style.backgroundColor == "red") {
+                body.style.backgroundColor = "white"
+                output.innerHTML = ""
+            } else {
+                body.style.backgroundColor = "red"
+                output.innerHTML = "<h1 style='color:white;'>Hammad ganteng banget ya Allah</h1>"
+            }
+        })
+
+        tombol.addEventListener("click", )
+    </script>
+</body>
+</html>

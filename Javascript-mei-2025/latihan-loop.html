@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <ol id="output"></ol>
+    <script>
+        // array adalah struktur data yang digunakan untuk menyimpan beberapa nilai dalam satu variabel
+        // array dapat menyimpan berbagai tipe data, termasuk string, number, boolean, dan objek
+        let output = document.getElementById('output')
+        for (let index = 100; index < 201; index+=10) {
+            output.innerHTML += `<li> index ke-${index} <br> </li>`
+        }
+    </script>
+</body>
+</html>

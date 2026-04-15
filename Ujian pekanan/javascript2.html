@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="output"></div>
+    <!-- berikut ini adlaha array  -->
+     <!-- 17, 12, 11, 7, 1, 9, 21, 37 -->
+      <!-- buatlah program untuk mencetak angka bilangan genap nya saja -->
+    <script>
+        const angka = [17, 12, 11, 7, 1, 9, 21, 37]
+
+        angka.forEach(number => {
+            if (number % 2 == 0){
+            document.querySelector("div").innerText += ` ${number} genap,`
+            } else {
+                document.querySelector("div").innerText += ` ${number} ganjil,`
+            }
+        })
+        // atau
+        for (const nomor of angka){
+            if(nomor % 2 == 0) console.log(`${nomor} genap`)
+            else console.log(`${nomor} ganjil`)
+        }
+        
+        
+    
+    </script>
+</body>
+</html>

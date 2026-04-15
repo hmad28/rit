@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Kategori</title>
+</head>
+<body>
+    <ul id="category-list"></ul>
+    <script>
+        fetch('http://127.0.0.1:8000/api/categories')
+        // untuk respon
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('gagal ambil data')
+                }
+                return response.json()
+            })
+            // untuk passing
+            .then(data => {
+                const list = document.querySelector('#category-list')
+                data.forEach(element => {
+                    const item = document.createElement('li')
+                    item.textContent = element.title // title dari table categories
+                    list.appendChild(item)
+                });
+            })
+            .catch(error => {
+                console.log('error endpoint yg kalian buat')
+            })
+    </script>
+</body>
+</html>

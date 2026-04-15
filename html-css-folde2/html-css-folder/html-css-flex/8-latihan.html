@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice makes perfect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            background-color: rgb(248, 246, 246);
+        }
+        .container {
+            width: 70%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .container .heading {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            gap: 15px;
+            margin: 40px 0px 20px 0px;
+        }
+        .container .heading .text1 {
+            font-weight: bold;
+            font-size: 2rem;
+            color: rgb(46, 46, 46);
+        }
+        .container .heading .stripe {
+            display: flex;
+            justify-content: center;
+        }
+        .container .status {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            justify-content: center;
+            height: 100vh;
+        }
+        .container .employee1 {
+            display: flex;
+            gap: 40px;
+        }
+        .container .employee2 {
+            display: flex;
+            gap: 40px;
+        }
+        .container .card{
+            background-color: white;
+            box-shadow: 3px 1px 5px 3px rgb(230, 230, 230);
+            width: 650px;
+            height: 250px;
+            display: flex;
+            flex-direction: column;
+            padding: 40px;
+        }
+        .container .card .profile {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .container .card .pro{
+           display: flex;
+           flex-direction: column;
+           gap: 5px;
+        }
+        .container .card .pro .star-pos{
+            display: flex;
+            gap: 3px;
+            margin-top: 10px;
+        }
+        .container .card .pro .star-pos .star{
+            color: rgb(255, 213, 0);
+        }
+        .container .card .pic img{
+            width: 90px;
+            border-radius: 50%;
+        }
+        .container .card .name{
+            font-weight: bold;
+            font-size: 1.3rem;
+            color: rgb(46, 46, 46);
+        }
+        .container .card .pos{
+            font-size: 0.9rem;
+        }
+        .container .status .employee1 .card .description .skill-des{
+            
+        }
+        .container .status .employee1 .card .description .skill-des i {
+            color: rgb(74, 136, 252);
+        }
+        .container .status .employee2 .card .description .skill-des i {
+            color: rgb(74, 136, 252);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="heading">
+            <div class="text1">Testimonials</div>
+            <div class="stripe">
+                <div style="background-color: blue; width: 50px;height: 3px;"></div>
+            </div>
+            <div class="text2">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+            </div>
+        </div>
+        <div class="status">
+            <div class="employee1">
+                <div class="card">
+                    <div class="profile">
+                        <div class="pic"><img src="./images/testimonials-1.jpg" alt=""></div>
+                        <div class="pro">
+                            <div class="name">Saul Goodman</div>
+                            <div class="pos">Ceo & Founder</div>
+                            <div class="star-pos">
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="description">
+                        <div class="skill-des">
+                            <i class="fa-solid fa-quote-left"></i>
+                             Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
+                            <i class="fa-solid fa-quote-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="profile">
+                        <div class="pic"><img src="./images/testimonials-1.jpg" alt=""></div>
+                        <div class="pro">
+                            <div class="name">Sara Wilsson</div>
+                            <div class="pos">Designer</div>
+                            <div class="star-pos">
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="description">
+                        <div class="skill-des">
+                            <i class="fa-solid fa-quote-left"></i>
+                             Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
+                            <i class="fa-solid fa-quote-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="employee2">
+                <div class="card">
+                    <div class="profile">
+                        <div class="pic"><img src="./images/testimonials-1.jpg" alt=""></div>
+                        <div class="pro">
+                            <div class="name">Jena Karlis
+                            </div>
+                            <div class="pos">Store Owner</div>
+                            <div class="star-pos">
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="description">
+                        <div class="skill-des">
+                            <i class="fa-solid fa-quote-left"></i>
+                            Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
+                            
+                            <i class="fa-solid fa-quote-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="profile">
+                        <div class="pic"><img src="./images/testimonials-1.jpg" alt=""></div>
+                        <div class="pro">
+                            <div class="name">Matt Brandon</div>
+                            <div class="pos">Freelancer</div>
+                            <div class="star-pos">
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                                <div class="star"><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="description">
+                        <div class="skill-des">
+                            <i class="fa-solid fa-quote-left"></i>
+                             Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
+                            
+                            <i class="fa-solid fa-quote-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

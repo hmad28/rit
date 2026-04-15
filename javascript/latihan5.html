@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="grade">
+    <button onclick="grade()">Cek Tingkat Kelas</button>
+    <div class="output"></div>
+    <script>
+        function grade(){
+            let grade = document.getElementById("grade").value
+            if(grade >= 90){
+                document.querySelector("div").innerText = `${grade} selamat kamu grade A`
+            } else if (grade >= 80 && grade < 90){
+                document.querySelector("div").innerText = `${grade} kamu grade B`
+            } else {
+                document.querySelector("div").innerText = `${grade} kamu grade C`
+            }
+        }
+    </script>
+</body>
+</html>

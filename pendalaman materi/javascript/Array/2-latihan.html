@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar cara membuat array</title>
+</head>
+<body>
+    <div id="output"></div>
+    <script>
+        let bulan = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+        let getOutput = ""
+        for(let i=0; i < bulan.length; i++) {
+            getOutput += `Bulan: ${bulan[i]} `
+        }
+        document.getElementById("output").innerText = getOutput
+    </script>
+</body>
+</html>

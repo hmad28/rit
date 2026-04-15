@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container {
+
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 40px;
+            background-color: black;
+            color: white;
+            align-items: center;
+        }
+        ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            font-size: 1.2rem;
+        }
+        a {
+            color: white;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .logo {
+            font-size: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Hammad</div>
+            <nav>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="home"></section>
+            <section id="about"></section>
+            <section id="contact"></section>
+        </main>
+
+        <footer></footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form - Text</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            margin: 20px;
+
+        }
+        input[name="nama"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+        }
+        input[name="email"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+        }
+        input[name="kuantitas"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+        }
+        input[name="warna"] {
+            height: 40px;
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+        }
+        input[name="sandi"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+        }
+        input[name="whatsapp"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+        }
+        input[name="tanggal"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+        }
+        input[name="domain"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+        }
+        input[name="foto"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .hobby {
+            margin-top: 20px;
+        }
+        input[name="jam"] {
+            padding: 10px;
+            width: 100%;
+            background-color: #F9F9F9;
+            border: 1px solid #CCCCCC;
+            border-radius: 6px;
+            display: block;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        input[name="submit_image"] {
+            width: 100px;
+        }
+        input[name="submit"] {
+            padding: 15px 0;
+            width: 130px;
+            text-align: center;
+            background-color:darkblue;
+            border:0;
+            border-radius: 6px;
+            display: block;
+            margin-bottom: 20px;
+            color: white;
+        }
+        input[name="reset"] {
+            padding: 15px 0;
+            width: 130px;
+            text-align: center;
+            background-color: darkgreen;
+            border: 0;
+            border-radius: 6px;
+            color: white;
+            margin-bottom: 20px;
+            display: block;
+        }
+        input[name="button"] {
+            padding: 15px 0;
+            width: 130px;
+            text-align: center;
+            background-color: darkcyan;
+            border: 0;
+            border-radius: 6px;
+            color: white;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- seluruh tag didalam form wajib dibungkus dgn tag form -->
+     <!-- method form selalu post -->
+    <form action="" method="post">
+        <!-- atribut name nanti ada kaitannya dgn bahasa server -->
+         <!-- bahasa server: go, java, python, c/c++, php. .net, dll -->
+        <input type="text" name="nama" placeholder="Nama Lengkap">
+        <input type="email" name="email" placeholder="Alamat Email">
+        <input type="number" name="kuantitas" value="1">
+        <input type="password" name="sandi" placeholder="Kata Kunci">
+        <input type="color" name="warna" value="1">
+        <input type="tel" name="whatsapp" placeholder="Nomor WA">
+        <input type="date" name="tanggal">
+        <input type="url" name="domain" placeholder="Website">
+        <input type="file" name="foto">
+        <!-- hidden digunakan nanti saat belajar bahasa server -->
+        <input type="hidden" name="id" value="1001">
+        <input type="radio" name="kelamin" value="0"> Perempuan
+        <input type="radio" name="kelamin" value="0"> Pria
+        <div class="hobby">
+            <div><input type="checkbox" name="hobi" value="1"> Membaca Al-Qur'an</div>
+            <div><input type="checkbox" name="hobi" value="1"> Membaca Kitab Para Salaf</div>
+            <div><input type="checkbox" name="hobi" value="1"> Membaca Buku Pelajaran IT</div>
+        </div>
+        <input type="time" name="jam">
+        <input type="image" src="./submit[1].png" name="submit_image" alt="Submit">
+        <input type="submit" name="submit" value="Submit">
+        <input type="reset" name="reset" value="reset">
+        <input type="button" name="button" value="button" onclick="alert('Hello World!')">
+
+    </form>
+</body>
+</html>

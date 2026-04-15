@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="output"></div>
+    <script>
+        // buatlah sebuah array object untuk produk atau card
+        // ada id, name, price
+        // buat 3 objek saja
+        const cart = [
+            {id:1, nama:"laptop", price:10},
+            {id:2, nama:"charger", price:50},
+            {id:3, nama:"gelas", price:30},
+            {id:4, nama:"mouse", price:60}
+        ]
+
+        // untuk memutuskan id ke berapa yang mau dihapus
+        let remove_produk_id = 3
+
+        let update_cart = cart.filter(item => item.id != remove_produk_id)
+
+        console.log(cart)
+        console.log(update_cart)
+        
+    </script>
+</body>
+</html>

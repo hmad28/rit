@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    
+    <script>
+        // buat array 5, 8, 12, 15, 7, 22, 30, 4, 18, 11
+        // kelompokkan menjadi bilagan genap didalam variabel bilangan genap
+        // kelompokkan menjadi bilagan genap didalam variabel bilangan ganjil
+        // cetak masing2 variabel dgn console.log
+
+        let angka = [5, 8, 12, 15, 7, 22, 30, 4, 18, 11]
+        let genap = []
+        let ganjil = []
+
+        angka.forEach(num => {
+            if(num % 2 == 0) genap.push(num)
+            else ganjil.push(num)
+        });
+
+        console.log(`bilangan genap: ${genap}`)
+        console.log(`bilangan ganjil: ${ganjil}`)
+        
+    </script>
+</body>
+</html>

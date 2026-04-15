@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #output {
+            width: 200px;
+            height: 200px;
+            background-color: black;
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- membuat 2 input dgn nama box n circle -->
+    <!-- membuat div id output dgn width dan height 200px, bg black -->
+    <!-- ketika box diisi kotak maka output akan menjadi kotak -->
+    <!-- ketika circle diisi lingkaran maka output akan menjadi lingkaran -->
+    <input type="text"class="box" placeholder="ketik 'kotak' agar jadi kotak" style="padding: 15px 25px; border-radius: 8px;">
+    <input type="text" class="circle" placeholder="ketik 'lingkaran' agar jadi lingkaran" style="padding: 15px 25px; border-radius: 8px;">
+    <div id="output"></div>
+    <script>
+        document.querySelector('.circle').addEventListener('change', function(){
+            let box = document.querySelector('.box').value
+            let circle = document.querySelector('.circle').value
+            let output = document.getElementById('output')
+
+            if (circle === 'lingkaran') {
+                output.style.borderRadius = "50%"
+            } 
+            if (box === 'kotak') {
+                output.style.borderRadius = "0"
+            }
+        })
+    </script>
+</body>
+</html>

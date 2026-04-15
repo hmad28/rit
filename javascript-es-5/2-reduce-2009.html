@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="output"></div>
+    <script>
+        const angka = [1, 2, 3, 4]
+        // .reduce() adalah fungsi di javascript es5 yang digunakan untuk mengakumulasikan
+        // -nilai berdasarkan kondisi tertentu.
+        // update adalah nilai yang akan terus di perbarui saat perulangan di jalankan.
+        // current adalah nilai array saat ini dari array yang sedang di proses akumulasinya.
+        // 0 adalah nilai awal dari akumulatornya.
+
+        // pengulangan pertama
+        // ---------------------------
+        // update               =     0 (nilai awal akumulatornya)
+        // current              =     1 (nilai dari elemen pertama array)
+        // update + current     =     0 + 1
+        // hasil updatenya      =     1
+
+        // pengulangan kedua
+        // ---------------------------
+        // update               =     1 (nilai awal akumulatornya)
+        // current              =     2 (nilai dari elemen pertama array)
+        // update + current     =     1 + 2
+        // hasil updatenya      =     3
+
+        // pengulangan ketiga
+        // ---------------------------
+        // update               =     3 (nilai awal akumulatornya)
+        // current              =     3 (nilai dari elemen pertama array)
+        // update + current     =     3 + 3
+        // hasil updatenya      =     6
+
+        // pengulangan keempat
+        // ---------------------------
+        // update               =     6 (nilai awal akumulatornya)
+        // current              =     4 (nilai dari elemen pertama array)
+        // update + current     =     6 + 4
+        // hasil updatenya      =     10
+        
+        const number = angka.reduce((update, current) => update + current, 0)
+        document.querySelector(".output").innerHTML = number
+    </script>
+</body>
+</html>

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hammad - UAS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"/>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: arial;
+        }
+        body {
+        background-color: black;
+
+        }
+        .container {
+            width: 100%;
+            height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .phone {
+            width: 350px;
+            height: 100dvh;
+            background-color: white;
+        }
+        .header {
+            width: 100%;
+            display: flex;
+            padding: 10px 20px 0 20px;
+            font-weight: bold;
+            font-size: .8rem;
+            justify-content: space-between;
+        }
+        .left-bar {
+            display: flex;
+            gap: 3px;
+        }
+        .right-bar {
+            display: flex;
+            gap: 5px;
+        }
+        .address {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding:15px 15px 10px 15px;
+            font-size: .8rem;
+        }
+        .search-bar{
+            background-color: rgb(242, 242, 242);
+            width: 100%;
+            padding: 5px 10px;
+            border-top: 1px solid gray;
+            border-bottom: 1px solid gray;
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+        .page {
+            width: 100%;
+            padding: 5px 10px 80px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background-color: white;
+            margin-top: 110px;
+        }
+        .baris {
+            display: flex;
+            gap: 10px;
+        }
+        .gambar img{
+            width: 100%;
+            border-top-right-radius: 5px;
+            border-top-left-radius: 5px;
+        }
+        .card {
+            width: calc(100%/2);
+            background-color: white;
+            border-radius: 5px;
+            border: 2px solid rgb(207, 207, 207);
+            position: relative;
+        }
+        .penjelasan {
+            padding: 5px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            font-size: .8rem;
+        }
+        .harga {
+            font-size: .9rem;
+            font-weight:900;
+        }
+        .perbulan {
+            font-size: .7rem;
+            font-weight: bold;
+            color: blue;
+        } 
+        .tahun {
+            font-size: .7rem;
+            color: gray;
+        }
+        .lokasi {
+            margin-top: 10px;
+            font-size: .6rem;
+            color: gray;
+
+        }
+        .footer {
+            width: 350px;
+            height: 60px;
+            background-color: white;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            border-top: 1px solid rgb(206, 206, 206);
+            position: fixed;
+            bottom: 10px;
+            z-index: 999;
+        }
+        .plus {
+            width: 40px;
+            border-radius: 50%;
+            height: 40px;
+            background-color: white;
+            position: absolute;
+            border: 3.5px solid blue;
+            top: -20px;
+            left: 155px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .icon {
+            width: 100%;
+            height: 40px;
+            display: flex;
+        }
+        .kotak {
+            width: calc(100%/5);
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .text {
+            font-size: .5rem;
+            color: gray;
+        }
+        .main-text {
+            color: black;
+        }
+        .sell {
+            justify-content: end;
+            padding-bottom: 11px;
+        }
+        .logo-ikon {
+            color: gray;
+        }
+        .garis {
+            width: 130px;
+            height: 3px;
+            background-color: black;
+            border-radius: 10px;
+            position: absolute;
+            bottom: -5px;
+            left: 110px;
+        }
+        .like {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            box-shadow: 1px 1px 5px 1px rgb(4, 4, 4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: .8rem;
+            position: absolute;
+            z-index: 99;
+            background-color: white;
+            top: 5px;
+            right: 5px;
+        }
+        .input input{
+            padding: 5px 30px;
+            width: 310px;
+            border: 2px solid black;
+            border-radius: 8px;
+        }
+        .input {
+            position: relative;
+            width: 100%;
+        }
+        .input i {
+            position: absolute;
+            font-size: .8rem;
+            top: 8px;
+            left: 8px;
+            color: gray;
+        }
+        .blok-lokasi {
+            display: flex;
+            gap: 5px;
+        }
+        .lainnya {
+            display: flex;
+            gap: 10px;
+        }
+        .atasan {
+            position: fixed;
+            z-index: 999;
+            background-color: white;
+            width: 350px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="phone">
+            <div class="atasan">
+                <div class="header">
+                    <div class="left-bar">
+                        <div class="jam">10.23</div>
+                        <div class="lonceng">
+                            <i class="fa-solid fa-bell-slash"></i>
+                        </div>
+                    </div>
+                    <div class="right-bar">
+                        <i class="fa-solid fa-signal"></i>
+                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-battery-quarter"></i>
+                    </div>
+                </div>
+                <div class="address">
+                    <div class="blok-lokasi">
+                        <div class="logo">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="alamat">Cileungsi, Bogor Kab.</div>
+                        <div class="bawah"><i class="fa-solid fa-chevron-down"></i></div>
+    
+                    </div>
+                    <div class="lainnya">
+                        <i class="fa-solid fa-percent"></i>
+                        <i class="fa-regular fa-file-lines"></i>
+                    </div>
+                </div>
+                <div class="search-bar">
+                    <div class="input">
+                        <input type="text" placeholder="Find Cars, Mobile Phones and more...">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <div class="kring">
+                        <i class="fa-regular fa-bell"></i>
+                    </div>
+                </div>
+
+            </div>
+            <div class="page">
+                <div class="baris">
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="baris">
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="baris">
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="baris">
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="baris">
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="gambar">
+                            <img src="../images/download (1).jpeg" alt="">
+                        </div>
+                        <div class="penjelasan">
+                            <div class="harga">
+                                Rp 218.000.000
+                            </div>
+                            <div class="perbulan">
+                                Rp 5.2 mio/month
+                                <i class="fa-solid fa-circle-info"></i>
+                            </div>
+                            <div class="deskripsi">
+                                [OLX Mobbi] Dp Renda...
+                            </div>
+                            <div class="tahun">2021</div>
+                            <div class="lokasi">Kemayoran</div>
+                        </div>
+                        <div class="like">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="footer">
+                <div class="plus">+</div>
+                <div class="icon">
+                    <div class="kotak rumah">
+                        <div class="main-text">
+                            <i class="fa-solid fa-house"></i>
+                        </div>
+                        <div class="text main-text">EXPLORE</div>
+                    </div>
+                    <div class="kotak chat">
+                        <div class="logo-ikon">
+                            <i class="fa-solid fa-comment"></i>
+                        </div>
+                        <div class="text">CHAT</div>
+                    </div>
+                    <div class="kotak sell">
+                        <div class="logo-ikon">
+                        </div>
+                        <div class="text">SELL</div>
+                    </div>
+                    <div class="kotak ads">
+                        <div class="logo-ikon">
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="text">MY ADS</div>
+                    </div>
+                    <div class="kotak akun">
+                        <div class="logo-ikon">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                        <div class="text">MY ACCOUNT</div>
+                    </div>
+                </div>
+                <div class="" style="padding: 10px; background-color: white;"></div>
+                <div class="garis"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

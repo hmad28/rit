@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"/>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: arial;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            width: 370px;
+            height: 100dvh;
+            background-color: black;
+        }
+        .header {
+            display: flex;
+            color: white;
+            font-size: .8rem;
+            justify-content: space-between;
+            padding: 8px 50px;
+        }
+        .signal-wifi-battery {
+            display: flex;
+            gap: 5px;
+            font-size: .7rem;
+            align-items: center;
+        }
+        .edit-plus {
+            display: flex;
+            justify-content: space-between;
+            padding: 0px 20px;
+            color: white;
+            font-size: .8rem;
+            color: orange;
+            font-weight: thinner;
+        } 
+        .edit-plus i {
+            color: orange;
+            font-size: 1rem;
+        }
+        .title {
+            padding: 10px 20px;
+            color: white;
+            font-size: .9rem;
+            margin-bottom: 8px;
+        }
+        .sleep-wakeup {
+            display: flex;
+            color: white;
+            font-size: .8rem;
+            padding: 0px 20px;
+            font-weight: 550;
+            margin-bottom: 10px;
+        }
+        .sleep-wakeup i {
+            margin-right: 5px;
+        }
+        .no-alarm-setup {
+            display: flex;
+            justify-content: space-between;
+            padding: 0px 20px;
+            color: white;
+            font-size: .65rem;
+            margin-top: 10px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .no-alarm-setup .no-alarm {
+            color: gray;
+        }
+        .setup {
+            color: orange;
+            font-weight: 500;
+            background-color: rgb(45, 45, 45);
+            padding: 5px 7px;
+            border-radius: 15px;
+            font-size: .6rem;
+            font-weight: bold;
+        }
+        .title-other {
+            color: white;
+            font-size: .8rem;
+            margin-top: 23px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            padding: 0px 20px;
+        }
+        .other {
+            padding: 0px 20px;
+            color: white;
+            font-size: .8rem;
+        }
+        .line {
+            border: none;
+            height: .5px;
+            margin-left: 20px;
+            background-color: rgb(29, 29, 29);
+        }
+        hr {
+            border: none;
+            height: .5px;
+            background-color: rgb(29, 29, 29);
+        }
+        .alarm {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0px;
+        }
+        .alarm-off {
+            color: gray;
+        }
+        .clock {
+            font-size: 3.3rem;
+            font-weight: 1px;
+            font-family:'Courier New', Courier, monospace;
+            letter-spacing: -10px;
+        }
+        .day-alarm {
+            font-size: .75rem;
+        }
+        .on-or-off {
+            width: 40px;
+            height: 24px;
+            border-radius: 20px;
+            padding: 3px;
+            display: flex;
+            align-items: center;
+        }
+        .on {
+            background-color: rgb(83, 233, 83);
+            justify-content: end;
+        }
+        .off {
+            background-color: rgb(45, 45, 45);
+            justify-content: start;
+        }
+        .toggle {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border-radius: 50%;
+            transition: all .3s ease-in-out;
+        }
+        .footer {
+            padding: 1px 20px;
+            height: 72px;
+            background-color: rgb(29, 29, 29);
+            position: relative;
+        }
+        .menu {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: white;
+            margin-top: 10px;
+        }
+        .menu-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: .8rem;
+            gap: 3px;
+            color: gray;
+        }
+        .footer-line {
+            background-color: white;
+            margin-top: 10px;
+            width: 40%;
+            height: 5px;
+            border-radius: 10px;
+            position: absolute;
+            bottom: 8px;
+            left: 30%;
+        }
+
+        .menu-item span {
+            font-size: .6rem;
+        }
+        @media (max-width: 480px) {
+            body {
+                background-color: black;
+            }
+            .container {
+                width: 100%;
+            }
+            .header {
+                width: 100%;
+                position: fixed;
+                background-color: black;
+            }
+            .edit-plus {
+                margin-top: 30px;
+            }
+            .footer {
+                width: 100%;
+                position: fixed;
+                bottom: 0;
+            }
+            .last {
+                margin-bottom: 65px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="time">15.52</div>
+            <div class="signal-wifi-battery">
+                <div class="signal-icon"><i class="fa-solid fa-signal"></i></div>
+                <div class="wifi-icon"><i class="fa-solid fa-wifi"></i></div>
+                <div class="battery-icon"><i class="fa-solid fa-battery-half"></i></div>
+            </div>
+        </div>
+        <div class="edit-plus">
+            <div class="edit">Edit</div>
+            <div class="plus"><i class="fa-solid fa-plus"></i></div>
+        </div>
+        <div class="title">
+            <h1>Alarms</h1>
+        </div>
+        <div class="sleep-wakeup">
+            <i class="fa-solid fa-bed"></i> Sleep | Wake Up
+        </div>
+        <hr class="line">
+        <div class="no-alarm-setup">
+            <div class="no-alarm">No Alarm</div>
+            <div class="setup">SET UP</div>
+        </div>
+        <hr class="line">
+        <div class="title-other">Other</div>
+        <hr class="line">
+        <div class="other">
+            <div class="alarm">
+                <div class="time-alarm">
+                    <div class="clock">03.30</div>
+                    <div class="day-alarm">Wake Up, every day</div>
+                </div>
+                <div class="on-or-off on">
+                    <div class="toggle"></div>
+                </div>
+            </div>
+            <hr>
+            <div class="alarm">
+                <div class="time-alarm alarm-off">
+                    <div class="clock">03.44</div>
+                    <div class="day-alarm">Alarm</div>
+                </div>
+                <div class="on-or-off off">
+                    <div class="toggle"></div>
+                </div>
+            </div>
+            <hr>
+            <div class="alarm">
+                <div class="time-alarm ">
+                    <div class="clock">03.45</div>
+                    <div class="day-alarm">Alarm</div>
+                </div>
+                <div class="on-or-off on">
+                    <div class="toggle"></div>
+                </div>
+            </div>
+            <hr>
+            <div class="alarm">
+                <div class="time-alarm alarm-off">
+                    <div class="clock">03.46</div>
+                    <div class="day-alarm">Alarm</div>
+                </div>
+                <div class="on-or-off off">
+                    <div class="toggle"></div>
+                </div>
+            </div>
+            <hr>
+            <div class="alarm last">
+                <div class="time-alarm">
+                    <div class="clock">06.57</div>
+                    <div class="day-alarm">Alarm</div>
+                </div>
+                <div class="on-or-off on">
+                    <div class="toggle"></div>
+                </div>
+            </div>
+            <hr>
+        </div>
+        <div class="footer">
+            <div class="menu">
+                <div class="menu-item">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>World Clock</span>
+                </div>
+                <div class="menu-item" style="color: orange;">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Alarms</span>
+                </div>
+                <div class="menu-item">
+                    <i class="fa-solid fa-stopwatch-20"></i>
+                    <span>Stopwatch</span>
+                </div>
+                <div class="menu-item">
+                    <i class="fa-solid fa-hourglass-end"></i>
+                    <span>Timers</span>
+                </div>
+            </div>
+            <div class="footer-line"></div>
+        </div>
+    </div>
+</body>
+</html>

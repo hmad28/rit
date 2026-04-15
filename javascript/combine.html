@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <!-- #1 : console .log, .error, .warn -->
+    <!-- #2 : get element by selector-->
+    <div id="idoutput"></div>
+    <!-- #3 : query selector -->
+    <div class="classoutput"></div>
+    <!-- #4 : event click -->
+    <button class="tombol1">click me</button>
+
+    <script>
+        // #1
+        console.log("Hello World!!!")
+        console.error("error woy!")
+        console.warn("hati-hati")
+
+        // #2
+        // menggunakan selector id
+        var Id = "idHammad"
+        var outputId = document.getElementById("idoutput")
+        outputId.innerText = Id
+
+        // #3
+        // bisa digunakan untuk semua selector, 
+        // syaratnya nama selector diawali dgn tanda selector tersebut
+        var Class = "classHammad"
+        var outputClass = document.querySelector(".classoutput")
+        outputClass.innerText = Class
+         
+        // #4
+        var tombol = document.addEventListener("tombol1")
+        tombol.addEventListener("click", function(){
+            
+        })
+    </script>
+</body>
+</html>

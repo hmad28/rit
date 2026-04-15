@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Input Value</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body {font-family: Arial, Helvetica, sans-serif;
+        }
+        form{
+            background-color: antiquewhite; 
+            padding: 20px;
+            border-radius: 5px;
+        }
+        input[name=number]{
+            padding: 10px;
+            width: 100%;
+            border: 0;
+            box-direction: 0;
+            background-color: darkolivegreen;
+            color: white;
+            display: block;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        input[name=number]::placeholder{
+            color: white;
+        }
+        button[type=submit] {
+            padding: 10px;
+            width: 30%;
+            border: 0;
+
+            background-color: darkblue;
+            color: white;
+            border-radius: 5px;
+        }
+        #output {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <form onsubmit="return getNumber()"> 
+        <input type="text" name="number" placeholder="Number">
+        <button type="submit">Get Number</button>
+    </form>
+    <div id="output"></div>
+    <script>
+        // fungsi adalah sekumpulan baris program
+        function getNumber() {
+            // mendapatkan elemen
+            let getOutput = document.querySelector("#output")
+            // mendapatkan elemen sekaligus nilainya
+            let getValueNumber = document.querySelector("input[name=number]").value
+            let output = ""
+            for (let i = 1; i <= getValueNumber; i++){
+                output += `${i}`
+            }
+            getOutput.innerHTML = output
+            return false
+        }
+    </script>
+</body>
+</html>

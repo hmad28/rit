@@ -1,0 +1,17 @@
+.container {
+    background-color:#efefef;
+    width: 300px;
+    /* margin-left: auto; */
+    /* margin-right: auto;  */
+    /* margin left dan right = margin biasa saja */
+    margin: 200px auto 0 auto;
+    height: 300px;
+    border-radius: 10px;
+    /* step #1 */
+    position: relative; 
+}
+    /* stpe #2 */
+img {
+    position: absolute;
+    top: -50%;
+}

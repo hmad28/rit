@@ -1,0 +1,10 @@
+buat program bernama new-project
+yg menggunakan javascript dan html  
+
+pengunjung akan disuruh memasukkan nama seperti = hammad, matt, hamad 
+jika tidak sesuai maka, break dan bilang... maaf anda bukan orang yg kita cari 
+
+jika sesuai dgn salah satu nama nya, maka buat pertanyaan seperti
+lu udh makan? dgn h1 
+dan ada 2 tombol, yes dan no
+

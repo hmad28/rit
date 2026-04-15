@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Form Untuk Choose Data Negara</title>
+</head>
+<body>
+    <form action="" method="post">
+        <div>
+            <!-- Hanya Pilih 1 Negara -->
+            <select name="country">
+                <option value="1">Indonesia</option>
+                <option value="2">Malaysia</option>
+                <option value="3">Belanda</option>
+            </select>
+        </div>
+        <div>
+            <!-- Bisa Pilih Lebih Dari 1 Kota -->
+            <select name="city" multiple>
+                <option value="1">Jakarta</option>
+                <option value="2">Bogor</option>
+                <option value="3">Bekasi</option>
+            </select>
+        </div>
+        <div>
+            <button type="submit">Pilih</button>
+        </div>
+    </form>
+</body>
+</html>

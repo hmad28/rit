@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            font-family: arial;
+        }
+        button {
+            padding: 3px 5px;
+        }
+        .kotak {
+            margin-top: 20px;
+            width: 300px;
+            height: 300px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <button>Tampilkan Nama</button>
+    <div class="kotak"></div>
+    <script>
+        let tombol = document.querySelector('button')
+        let body = document.querySelector('body')
+        let kotak = document.querySelector('.kotak')
+
+        tombol.addEventListener('click', function (){
+            if (kotak.style.backgroundColor == "blue") {
+                kotak.style.backgroundColor = "red"
+                kotak.style.borderRadius = "0"
+            } else {
+                kotak.style.backgroundColor = "blue"
+                kotak.style.borderRadius = "50%"
+            }
+        })
+
+        tombol.addEventListener("click", )
+    </script>
+</body>
+</html>

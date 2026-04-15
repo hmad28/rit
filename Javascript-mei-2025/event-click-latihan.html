@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            font-family: arial;
+        }
+        button {
+            padding: 8px 12px;
+            border-radius: 4px;
+            color: white;
+            background-color: rgb(46, 46, 46);
+            border: 0;
+        }
+        .lingkaran {
+            margin-top: 20px;
+            width: 300px;
+            height: 300px;
+            background-color: red;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <button>Ubah Menjadi Kotak</button>
+    <div class="lingkaran"></div>
+    <script>
+        let tombol = document.querySelector('button')
+        let body = document.querySelector('body')
+        let lingkaran = document.querySelector('.lingkaran')
+
+        tombol.addEventListener('click', function (){
+            if (lingkaran.style.backgroundColor == "blue") {
+                lingkaran.style.backgroundColor = "red"
+                lingkaran.style.borderRadius = "50%"
+            } else {
+                lingkaran.style.backgroundColor = "blue"
+                lingkaran.style.borderRadius = "0"
+            }
+        })
+
+        tombol.addEventListener("click", )
+    </script>
+</body>
+</html>

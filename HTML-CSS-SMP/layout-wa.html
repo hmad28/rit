@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: arial;
+        }
+        .container {
+            width: 100%;
+            height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: ;
+        }
+        .phone {
+            background-color: rgb(40, 40, 40);
+            width: 450px;
+            height: 100dvh;
+            padding: 10px;
+        }
+        .card {
+            padding: 10px 10px;
+            display: flex;
+            border-radius: 8px;
+        }
+        .card:hover {
+            background-color: rgb(55, 55, 55);
+        }
+        .profile-picture {
+            width: 50px;
+            height: 50px;
+        }
+        .profile-picture img{
+            width: 100%;
+        }
+        .phone-number-message {
+            width: 70%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 5px;
+            gap: 1px;
+        }
+        .time-notif {
+            width: 16%;
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            padding: 5px;
+            gap: 5px;
+            color: gray;
+        }
+        .phone-number{
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: white;
+        }
+        .message {
+            font-weight:600;
+            color: rgb(0, 179, 81);
+            font-size: .9rem;
+        }
+        .time {
+            font-size: .7rem;
+            font-weight: 600;
+        }
+        .notif {
+            padding: 2px 5px;
+            border-radius: 50%;
+            font-size: .6rem;
+            background-color: rgb(0, 179, 81);
+            color: rgb(51, 51, 51);
+        }
+        .header {
+            width: 100%;
+            padding: 5px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .title {
+            color: white;
+        }
+        .search-bar input{
+            padding: 10px;
+            width: 100%;
+            border-radius: 8px;
+            border: 0;
+            background-color: rgb(55, 55, 55);
+            font-size: 1.1rem;
+            border-bottom: 1px solid gray;
+            color: gray;
+        }
+        .chat {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="phone">
+            <div class="header">
+                <div class="title-filter">
+                    <div class="title">
+                        <h1>Chats</h1>
+                    </div>
+                    <div class="edit-filter">
+                        <div class="edit"></div>
+                        <div class="filter"></div>
+                    </div>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search or start a new chat">
+                </div>
+            </div>
+            <div class="chat">
+                <div class="card">
+                    <div class="profile-picture">
+                        <img src="./Hammad-profile.png" alt="">
+                    </div>
+                    <div class="phone-number-message">
+                        <div class="phone-number">Hammad</div>
+                        <div class="message">typing...</div>
+                    </div>
+                    <div class="time-notif">
+                        <div class="time">13:28</div>
+                        <div class="notif">1</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="profile-picture">
+                        <img src="./Hammad-profile.png" alt="">
+                    </div>
+                    <div class="phone-number-message">
+                        <div class="phone-number">Hammad</div>
+                        <div class="message">typing...</div>
+                    </div>
+                    <div class="time-notif">
+                        <div class="time">13:28</div>
+                        <div class="notif">1</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="profile-picture">
+                        <img src="./Hammad-profile.png" alt="">
+                    </div>
+                    <div class="phone-number-message">
+                        <div class="phone-number">Hammad</div>
+                        <div class="message">typing...</div>
+                    </div>
+                    <div class="time-notif">
+                        <div class="time">13:28</div>
+                        <div class="notif">1</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

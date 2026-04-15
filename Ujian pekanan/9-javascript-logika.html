@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="masukkan angka" name="angka">
+    <button onclick="cek()">daftar</button>
+    <div id="output"></div>
+    <script>
+        // program untuk memasukkan angka
+        // dan ada tombol
+        // setiap input angka yg dimasukkan akan masuk ke daftar
+        // contoh : input pertama : 1, input kedua : 5, input ketiga: 3
+        // maka outputnya 1, 5, 3
+
+        let num = []
+        let button = document.querySelector("button")
+        let output = document.getElementById("output")
+
+        button.addEventListener("click", function(){
+            let daftar = document.querySelector("input[name=angka]").value
+            // parseInt adalah fungsi yg digunakan untuk mengkonversi bilangan string menjadi integer
+            let angka = parseInt(daftar)
+
+            // NaN = Not a Number, digunakan untuk memeriksa apakah nilai yang diberikan bukan angka
+            if (!isNaN(daftar)){
+                num.push(daftar)
+                // join adalah metode yg digunakan ketika kita ingin menggabungkan semua elemen dalam array menjadi sebuah string
+                output.textContent = num.join(", ")
+            } else {
+                alert("masukkan angka yg valid!")
+            }
+        })
+
+        
+    </script>
+</body>
+</html>

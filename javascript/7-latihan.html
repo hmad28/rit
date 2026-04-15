@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan</title>
+    <style>
+        button {
+            border: 0;
+        }
+        .red{
+            padding: 10px 30px;
+            background-color: red;
+            color: white;
+        }
+        .green{
+            padding: 10px 30px;
+            background-color: green;
+            color: white;
+        }
+        .blue{
+            padding: 10px 30px;
+            background-color: blue;
+            color: white;
+        }
+        .reset{
+            padding: 10px 30px;
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <button class="red">Red</button>
+    <button class="green">Green</button>
+    <button class="blue">Blue</button>
+    <button class="reset">Reset</button>
+    <script>
+        var tag_body = document.body
+        var red = document.querySelector(".red")
+        var green = document.querySelector(".green")
+        var blue = document.querySelector(".blue")
+        var reset = document.querySelector(".reset")
+
+        red.addEventListener("click", function(){
+            tag_body.style.backgroundColor = "red"
+        })
+        green.addEventListener("click", function(){
+            tag_body.style.backgroundColor = "green"
+        })
+        blue.addEventListener("click", function(){
+            tag_body.style.backgroundColor = "blue"
+        })
+        reset.addEventListener("click", function(){
+            tag_body.style.backgroundColor = "white"
+        })
+    </script>
+</body>
+</html>

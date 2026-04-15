@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- <ul>
+        <li>name: Jacascript</li>
+        <li>release: december 04, 1993</li>
+        <li>age: 28</li>
+        <li>description: front-end web and mobile developer</li>
+        <li>
+            skills:
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Bootstrap</li>
+                <li>Jacascript</li>
+            </ul>
+        </li>
+    </ul> -->
+    <div id="output"></div>
+    
+    <script>
+        const person = {
+            name: "Javascript",
+            release: "december 04, 1993",
+            age: 28,
+            description: "front-end web and mobile developer",
+            skills: ["HTML", "CSS", "Bootstrap", "Javascript"],
+        }
+
+        let output = "<ul>"
+        
+        for (const key in person) {
+           if(Array.isArray(person[key])) {
+            output += `<li>${key}`
+                    output += "<ul>"
+                        person[key].forEach(keahlian => {
+                            output += `<li>${keahlian}</li>`
+                        });
+                    output += "</ul>"
+                output += "</li>"
+           } else {
+                output += `<li>${key}: ${person[key]}</li>`
+           }
+        }
+
+        output += "</ul>"
+        document.getElementById("output").innerHTML = output
+    </script>
+</body>
+</html>

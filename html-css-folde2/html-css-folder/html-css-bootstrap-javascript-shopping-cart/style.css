@@ -1,0 +1,28 @@
+:root[data-bs-theme="purple"]{
+    --bs-body-bg: #092c52;
+    --bs-body-color: #ffffff;
+    --bs-navbar-bg: #092c52;
+    --bs-navbar-color: #ffffff;
+    --bs-navbar-brand-color: #ffffff;
+    --bs-link-color: #ffffff;
+    --bs-link-hover-color: #d6b8ff;
+    --bs-nav-link-color: #ffffff;
+    --bs-nav-link-hover-color: #ffffff;
+    
+}
+.bg-dark-blue{
+    background-color: #092c52 ;
+    color: #ffffff;
+}
+.navbar.navbar-expand-lg.bg-purple .navbar-brand{
+    color: #ffffff;
+}
+.navbar.navbar-expand-lg.bg-purple .navbar-toggler:focus{
+    box-shadow: none;
+}
+.navbar.navbar-expand-lg.bg-purple .nav-link{
+    color: #ffffff;
+}
+.navbar.navbar-expand-lg.bg-purple .nav-link:hover{
+    color: #d6b8ff;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        button {
+            background-color: blue;
+            color: white;
+            border: 0;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="output"></div>
+    <script>
+       const angka = [1,2,3,4,5,6,7,8,9,10]
+       for(let number of angka){
+        if(number % 2 == 0){
+            console.log(`${number} adalah genap`)
+        } else {
+            console.log(`${number} adalah ganjil`)
+        }
+       }
+        //atau
+
+        const genap = [10,20,30]
+        genap.forEach(puluhan => {
+            if(puluhan % 2 == 0){
+            console.log(`${puluhan} adalah genap`)
+        } else {
+            console.log(`${puluhan} adalah ganjil`)
+        }
+        });
+    </script>
+</body>
+</html>

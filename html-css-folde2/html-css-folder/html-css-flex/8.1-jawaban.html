@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .mt-40 {
+            margin-top: 40px;
+        }
+        .wrapper {
+            width: 100%;
+            margin: 0 auto;
+            padding: 80px;
+            background-color: #e3f6f6;
+        }
+        .container {
+            width: 1550px;
+            margin: 0 auto;
+        }
+        .container .row-heading {
+            width: 100%;
+            text-align: center;
+        }
+        .container .row-heading h1 {
+            color: #444444;
+            font-size: 3.5rem;
+        }
+        .container .row-heading .line {
+            width: 100px;
+            height: 5px;
+            background-color: blue;
+            margin: 25px auto 30px auto;
+        }
+        .container .row-heading .tagline {
+            font-size: 1.5rem;
+            color: #666666;
+        }
+        .container .row-testimonials {
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            margin: 100px auto;
+            justify-content: space-between;
+        }
+        .container .row-testimonials .item {
+            display: flex;
+            flex-direction: column;
+            width: 48.5%;
+            box-shadow: 0px 0px 30px 0px rgba(175, 175, 175, .2);
+            padding: 40px;
+            border: 1px solid #F9F9F9;
+            background-color: #FFFFFF;
+        }
+        .container .row-testimonials .item .item-1 {
+            display: flex;
+        }
+        .container .row-testimonials .item .item-1 .item-left {
+            padding-right: 20px;
+        }
+        .container .row-testimonials .item .item-1 .item-left img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+        }
+        .container .row-testimonials .item .item-1 .item-right {
+            
+        }
+        .container .row-testimonials .item .item-1 .item-right h3 {
+            color: #444444;
+            font-size: 1.4rem;
+            margin-bottom: 6px;
+        }
+        .container .row-testimonials .item .item-1 .item-right .title {
+            color: #666666;
+        }
+        .container .row-testimonials .item .item-1 .item-right .star {
+            color: rgb(236, 209, 5);
+            margin-top: 13px;
+        }
+        .container .row-testimonials .item .item-2 {
+            margin-top: 20px;
+            color: #888888;
+            font-size: 1.3rem;
+            line-height: 30px;
+            font-style: italic;
+        }
+        .container .row-testimonials .item .item-2 i {
+            color: cornflowerblue;
+            padding: 0 5px;
+        }
+        @media (max-width: 480px) {
+            * {
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .wrapper {
+                width: 100%;
+                background-color: #ccf5f5;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .container {
+                width: 100%;
+                border-color: black;
+                margin: 30px;
+            }
+            .container .row-heading {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                margin-bottom: -60px;
+            }
+            .container .row-heading h1 {
+            color: #444444;
+            font-size: 2rem;
+            }
+            .container .row-heading .line {
+                width: 100px;
+                height: 3px;
+                background-color: blue;
+                margin: 25px auto 30px auto;
+            }   
+            .container .row-heading .tagline {
+                font-size: 1.4rem;
+                color: #666666;
+            }
+            .container .row-testimonials {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 16px;
+                margin-bottom: -11px;
+            }
+                .container .row-testimonials .item {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                width: 350px;
+                box-shadow: 0px 0px 30px 0px rgba(175, 175, 175, .2);
+                padding: 20px;
+                border: 1px solid #F9F9F9;
+                background-color: #FFFFFF;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <div class="row-heading">
+                <h1>Testimonials</h1>
+                <div class="line"></div>
+                <div class="tagline">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</div>
+            </div>
+            <div class="row-testimonials">
+                <div class="item">
+                    <div class="item-1">
+                        <div class="item-left">
+                            <img src="https://bootstrapmade.com/content/demo/iLanding/assets/img/testimonials/testimonials-1.jpg">
+                        </div>
+                        <div class="item-right">
+                            <h3>Saul Goodman</h3>
+                            <div class="title">Ceo & Founder</div>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item-2">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-1">
+                        <div class="item-left">
+                            <img src="https://bootstrapmade.com/content/demo/iLanding/assets/img/testimonials/testimonials-1.jpg">
+                        </div>
+                        <div class="item-right">
+                            <h3>Sara Wilsson</h3>
+                            <div class="title">Designer</div>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item-2">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </div>
+                </div>
+                <div class="item mt-40">
+                    <div class="item-1">
+                        <div class="item-left">
+                            <img src="https://bootstrapmade.com/content/demo/iLanding/assets/img/testimonials/testimonials-1.jpg">
+                        </div>
+                        <div class="item-right">
+                            <h3>Jena Karlis</h3>
+                            <div class="title">Store Owner</div>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item-2">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </div>
+                </div>
+                <div class="item mt-40">
+                    <div class="item-1">
+                        <div class="item-left">
+                            <img src="https://bootstrapmade.com/content/demo/iLanding/assets/img/testimonials/testimonials-1.jpg">
+                        </div>
+                        <div class="item-right">
+                            <h3>Matt Brandon</h3>
+                            <div class="title">Freelancer</div>
+                            <div class="star">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item-2">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

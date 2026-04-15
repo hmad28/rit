@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <div></div>
+    <script>
+        var cetak = document.querySelector("div")
+        var nilai = 80
+
+        if (nilai >= 95) {
+            cetak.innerText = "nilai A"
+        } else if (nilai >= 85 && nilai < 95) {
+            cetak.innerText = "nilai B"
+        } else if (nilai >= 75 && nilai < 85) {
+            cetak.innerText = "nilai C"
+        } else if (nilai >= 60 && nilai < 75) {
+            cetak.innerText = "nilai D"
+        } else {
+            cetak.innerText = "nilai E"
+        }
+    </script>
+</body>
+</html>

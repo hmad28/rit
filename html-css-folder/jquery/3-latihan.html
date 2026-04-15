@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../bootstrap-5-x/node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-6">
+                <img src="./images/1 (1).png" alt="img-fluid">
+            </div>
+            <div class="col-6">
+                <li class="list-group-item">
+                    <button class="btn btn-sm w-100 red">Red</button>
+                </li>
+                <li class="list-group-item">
+                    <button class="btn btn-sm w-100 green">Green</button>
+                </li>
+                <li class="list-group-item">
+                    <button class="btn btn-sm w-100 blue">Blue</button>
+                </li>
+                <li class="list-group-item">
+                    <button class="btn btn-sm w-100 yellow">Yellow</button>
+                </li>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function(){
+            $(".red").on("click", function(){
+                $("img").fadeOut(500, function(){
+                    $("img").attr("src", "./images/1 (1).png").fadeIn(500)
+                })
+            })
+            $(".green").on("click", function(){
+                $("img").fadeOut(500, function(){
+                    $("img").attr("src", "./images/2 (1).png").fadeIn(500)
+                })
+            })
+            $(".blue").on("click", function(){
+                $("img").fadeOut(500, function(){
+                    $("img").attr("src", "./images/3.png").fadeIn(500)
+                })
+            })
+            $(".yellow").on("click", function(){
+                $("img").fadeOut(500, function(){
+                    $("img").attr("src", "./images/4.png").fadeIn(500)
+                })
+            })
+        })
+    </script>
+</body>
+</html>

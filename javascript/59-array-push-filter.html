@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        button {
+            background-color: blue;
+            color: white;
+            border: 0;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        i.fa-trash-can{
+            cursor: pointer;
+            color: rgb(230, 0, 0);
+        }
+    </style>
+</head>
+<body>
+    <h1>Kentang</h1>
+    <button>add to cart</button>
+    <div id="output"></div>
+    <script>
+        let cart = []
+        
+        let output = document.getElementById("output")
+        let tombol = document.querySelector("button")
+
+        tombol.addEventListener("click", function(){
+            const produk = `produk item: ${cart.length + 1}`
+
+            cart.push(produk)
+
+            output.innerHTML = ""
+
+            cart.forEach((barang, index) => {
+
+                const itemElement = document.createElement("p")
+
+                itemElement.innerHTML = `
+                    ${barang}
+                    <i 
+                        class="fa-solid fa-trash-can" 
+                        title="hapus produk ${index+1}"
+                        onclick ="removeItem(${index})">
+                    </i>
+                `
+
+                output.appendChild(itemElement)
+            })
+        })
+
+        function removeItem(id) {
+            cart = cart.filter((_, index) => index != id)
+
+            output.innerHTML = ""
+
+            cart.forEach((barang, index) => {
+
+                const itemElement = document.createElement("p")
+
+                itemElement.innerHTML = `
+                    ${barang}
+                    <i 
+                        class="fa-solid fa-trash-can" 
+                        title="hapus produk ${index+1}"
+                        onclick ="removeItem(${index})">
+                    </i>
+                `
+
+                output.appendChild(itemElement)
+            })
+        }
+    </script>
+</body>
+</html>

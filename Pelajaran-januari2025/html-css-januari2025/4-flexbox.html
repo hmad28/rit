@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Dasar Pertama Flexbox</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        .pembungkus {
+            display: flex;
+            width: 100%;
+            background-color: purple;
+            padding: 20px;
+            gap: 20px;
+        }
+        .kuning {
+            background-color: #ffff00;
+            width: 100px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Step #1 Pembungkus wajib flex -->
+    <!-- Step #2 Membuat jarak antar elemen dgn gap -->
+     <div class="pembungkus">
+        <div class="kuning">Bogor</div>        
+        <div class="kuning"></div>        
+     </div>
+</body>
+</html>

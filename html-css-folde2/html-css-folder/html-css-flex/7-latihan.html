@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories Motor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            width: max-content;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px auto 0 auto;
+        }
+        .container .title {
+            display: flex;
+            margin: 0 auto;
+        }
+        .container .product {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .container .item {
+            background-color: white;
+            box-shadow: 5px 5px 10px 0px rgb(209, 209, 209);
+            border-radius: 15px;
+        }
+        .container .item img {
+            width: 200px;
+            margin: 20px 40px 2px 40px;
+        }
+        .container .item .description .name {
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-align: start;
+            margin-left: 10px;
+        }
+        .container .item .description .price {
+            margin: 5px 10px -1px;
+            font-size: 1.1rem;
+        }
+        .container .item .description .status {
+            display: flex;
+            align-items: center;
+            margin: -5px 0px 20px 0px;
+            gap: 50px;
+        }
+        .container .item .description .status .recomended {
+            font-size: 0.7rem;
+            margin: 0px 0px 0px 10px;
+        }
+        .container .item .description .status .right {
+            background-color: rgb(54, 54, 193);
+            width: 20px;
+            height: 20px;
+        }
+        .container .item .description .status .right i {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            color: white;
+            width: 20px;
+            height: 20px;
+        }
+        @media (max-width:480px) {
+            .container {
+                width: 100%;
+                margin: 0;
+            }
+            .container .product  {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 16pxpx;
+                align-items: center
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <h2>ACCESSORIES</h2>
+        </div>
+        <div class="product">
+            <div class="item">
+                <img src="./images/mtr1.jpg" alt="">
+                <div class="description">
+                    <div class="name">REAR CARRIER XMAX 250</div>
+                    <div class="price">Rp 1,400,000</div>
+                    <div class="status">
+                        <div class="recomended">HED (Harga Eceran yang Disarankan)</div>
+                        <div class="right">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="./images/mtr2.jpg" alt="">
+                <div class="description">
+                    <div class="name">TRUNK MOUNT PLATE KIT</div>
+                    <div class="price">Rp 730,000</div>
+                    <div class="status">
+                        <div class="recomended">HED (Harga Eceran yang Disarankan)</div>
+                        <div class="right">
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="./images/mtr3.jpg" alt="">
+                <div class="description">
+                    <div class="name">HIGH SCREEN XMAX 250</div>
+                    <div class="price">Rp 1,800,000</div>
+                <div class="status">
+                    <div class="recomended">HED (Harga Eceran yang Disarankan)</div>
+                    <div class="right">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="./images/mtr4.jpg" alt="">
+                <div class="description">
+                    <div class="name">KNUCKLE VISOR</div>
+                    <div class="price">Rp 1,150,000</div>
+                <div class="status">
+                    <div class="recomended">HED (Harga Eceran yang Disarankan)</div>
+                    <div class="right">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

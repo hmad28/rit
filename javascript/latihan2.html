@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- buatlah sebuah array yg berisi daftar nilai siswa -->
+    <!-- 85, 40, 79, 90, 62, 55, 30, 95, 100, 75, 72, 89. -->
+    <!-- buatlah program untuk memeriksa setiap nilai didalam array -->
+    <!-- jika nilai lebih besar atau sama dengan 75 : nilainya -->
+    <!-- makaa outputnya lulus -->
+    <!-- jika nilai kurang dari 75, maka tidak lulus : angka nilainya -->
+    <div class="output"></div>
+    <script>
+        const nilai = [85, 40, 79, 90, 62, 55, 30, 95, 100, 75, 72, 89]
+
+        nilai.forEach(nilaiSiswa => {
+            if (nilaiSiswa >= 75){
+                document.querySelector("div").innerHTML += `${nilaiSiswa} adalah nilai yang bagus <br>`
+            } else {
+                document.querySelector("div").innerHTML += `${nilaiSiswa} coba lagi <br>`
+            }
+        })
+    </script>
+</body>
+</html>

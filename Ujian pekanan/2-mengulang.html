@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        // buatlah sebuah array yg terdiri dari "pisang", "jeruk", 
+        // "apel", "mangga", "jeruk", "belimbing", "nangka", "nanas"
+
+        const fruit = ["pisang", "jeruk", "apel", "mangga", "jeruk", "belimbing", "nangka", "nanas"]
+        let total = {}
+
+        for (const buah of fruit) {
+            if(total[buah]){
+                total[buah]++
+            } else {
+                total[buah] = 1
+            }
+        }
+        console.log(total)
+
+        for (const key in total) {
+            console.log(`${key}: ${total[key]}`)
+        }
+    </script>
+</body>
+</html>

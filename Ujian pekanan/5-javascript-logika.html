@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .d-none{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+        <button class="matikan">matikan</button>
+        <img src="./mati.gif">
+        <button class="nyalakan">nyalakan</button>
+    <script>
+        // buat tombol mati dan nyala
+
+        document.querySelector(".nyalakan").addEventListener("click", function(){
+            document.querySelector("img").src = "./nyala.gif"
+        })
+
+        document.querySelector(".matikan").addEventListener("click", function(){
+            document.querySelector("img").src = "./mati.gif"
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thumbnail Stack</title>
+  <style>
+    .stack-container {
+      position: relative;
+      width: 320px; /* ukuran container utama */
+      margin: 50px auto;
+    }
+
+    .layer {
+      position: absolute;
+      height: 180px;
+      border-radius: 16px;
+      background-color: white;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .layer1 {
+      top: 8px;
+      width: 90%;
+      z-index: 0;
+    }
+
+    .layer2 {
+      top: 4px;
+      width: 95%;
+      z-index: 1;
+    }
+
+    .main-thumbnail {
+      position: relative;
+      width: 100%;
+      height: 180px;
+      border-radius: 16px;
+      overflow: hidden;
+      z-index: 2;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    .main-thumbnail img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="stack-container">
+    <div class="layer layer1"></div>
+    <div class="layer layer2"></div>
+    <div class="main-thumbnail">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGulVYznuO3AIXARkY4ta9Apteso_iDrlWyeOTrcP5cnf2WlmmBz8Pnpytk9HCo82yDdwPUs9DuEn15Z4g9jC9mnGhAeMrFMo9wju_OOjQxf_YRJLSmpnHSjEGKuM5tBOSRq4ccze-8q4/s16000/youtubethumbnaildownloader.png" alt="Thumbnail">
+    </div>
+  </div>
+
+</body>
+</html>

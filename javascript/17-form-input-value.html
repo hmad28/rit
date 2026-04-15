@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form - Input Value</title>
+    <link rel="icon" type="image/x-icon" href="https://www.dumetschool.com/assets/images/dsicon.ico">
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: arial; }
+        form { 
+            background-color: antiquewhite; 
+            padding: 20px;
+            border-radius: 5px;
+        }
+        input[name=number] {
+            padding: 10px;
+            width: 100%;
+            border: 0;
+            background-color: darkslategrey;
+            color: white;
+            display: block;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        input[name=number]::placeholder {
+            color: white;
+        }
+        button[type=submit] {
+            padding: 10px;
+            width: 30%;
+            border: 0;
+            background-color: darkblue;
+            color: white;
+            border-radius: 5px;
+        }
+        #output {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        button[type=button] {
+            padding: 10px;
+            width: 30%;
+            border: 0;
+            background-color: darkgreen;
+            color: white;
+            border-radius: 5px;
+        }
+        .d-none {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <form onsubmit="return getNumber()">
+        <input type="text" name="number" placeholder="Number">
+        <button type="submit">Get Number</button>
+    </form>
+    <div id="output"></div>
+    <button type="button" onclick="kopi()">Copy</button>
+    <script>
+        // menambahkan kelas untuk menyembunyikan
+        document.querySelector("button[type=button]").classList.add("d-none")
+
+        // fungsi adalah sekumpulan baris program
+        function getNumber() {
+            // mendapatkan elemen sekaligus nilainya
+            let getValueNumber = document.querySelector("input[name=number]").value
+            
+            // cek jika kosong
+            if (getValueNumber == "" || getValueNumber <= 0) {
+                document.querySelector("input[name=number]").style.backgroundColor = "#FF0000"
+                return false
+            } else {
+                // menghapus kelas agar tampil
+                document.querySelector("button[type=button]").classList.remove("d-none")
+                
+                // mendapatkan elemen
+                let getOutput = document.querySelector("#output")
+                
+                // deklarasi variable output
+                let output = ""
+                // mencetak dengan for
+                for (let i = 1; i <= getValueNumber; i++) {
+                    if ((i % 2) != 0) {
+                        output += `${i} `
+                    }
+                }
+                // mengirim nilai
+                getOutput.innerHTML = output
+                // mencegah agar halaman tidak melakukan submit dan refresh
+                return false
+            }
+        }
+    
+        // membuat fungsi untuk meng-copy
+        function kopi() {
+            // mendapatkan elemen yang ingin kita salin textnya
+            let getText = document.querySelector("#output").innerText
+
+            // menyalin text ke clipboard
+            // () => { ... } ini adalah arrow function
+            navigator.clipboard.writeText(getText).then(() => {
+                alert("Teks berhasil Kamu copy.")
+            }).catch(error => {
+                alert("Teks gagal Kamu copy!")
+            })
+        }
+    </script>
+</body>
+</html>

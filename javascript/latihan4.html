@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="number">
+    <button onclick="CekAngka()">Cek Angka Disini</button>
+    <div class="output"></div>
+    <script>
+        function CekAngka(){
+            let angka = document.getElementById("number").value
+
+            if (angka % 2 == 0) {
+                document.querySelector("div").innerText = `${angka} adalah angka genap`
+            } else {
+                document.querySelector("div").innerText = `${angka} adalah angka ganjil`
+            }
+        }
+    </script>
+</body>
+</html>

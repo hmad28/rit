@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="angka 1" class="angka1">
+    <input type="text" placeholder="angka 2" class="angka2">
+    <div class=""></div>
+    <script>
+        
+        document.querySelector('.angka2').addEventListener('change', function(e){
+            let angka1 = document.querySelector('.angka1').value
+            let angka2 = document.querySelector('.angka2').value
+            let output = document.querySelector('div')
+            let hasil = `${parseInt(angka1)} + ${parseInt(angka2)} = ${parseInt(angka1)+parseInt(angka2)}`
+
+            output.innerText = hasil
+        })
+    </script>
+</body>
+</html>

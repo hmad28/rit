@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form With CSS</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 20px auto 0 auto;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            background-color: yellow;
+        }
+        form {
+            width: 300px;
+            background-color: #efefef;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        .mb-10 {
+            margin-bottom: 10px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type=text], input[type=password] {
+            border: 0;
+            padding: 10px;
+            border-radius: 5px;
+            width: 100%;
+            margin: 0;
+        }
+        input[type=submit] {
+            border: 0;
+            padding: 10px;
+            background-color: #0D82DB;
+            border-radius: 5px;
+            width: 100%;
+            margin: 0;
+            color: #FFFFFF;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <form action="" method="post">
+        <div class="mb-10">
+            <label for="username">Username</label>
+            <input type="text" name="username" placeholder="Username">
+        </div>
+        <div class="mb-10">
+            <label for="password">Password</label>
+            <input type="password" name="password" placeholder="Password">
+        </div>
+        <input type="submit" name="login" value="Sign In">
+    </form>
+</body>
+</html>

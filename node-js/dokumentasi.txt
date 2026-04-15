@@ -1,0 +1,4 @@
+Node Js adalah engine di javascript yg digunakan untuk server
+kesimpulan, dgn node js... javascript bisa dijalankan di server
+
+3 keyword untuk variable: var, let, const 

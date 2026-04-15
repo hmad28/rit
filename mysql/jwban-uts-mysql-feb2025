@@ -1,0 +1,52 @@
+cars
+- id
+- name 
+- type
+- price_per_day
+- available (BOOLEAN)
+
+customers
+- id
+- name
+- email
+- phone
+ 
+rentals
+- id
+- car_id
+- customer_id
+- rent_date (DATE)
+- return_date (DATE)
+- total_price
+
+-- SOAL KE 1
+buat tabel dgn 3 nama tabel diatas dan disertai nama kolomnya!
+
+-- SOAL KE 2
+masukkan contoh data ke dalam tabel berikut (bebas)
+- tabel cars
+- tabel customers
+
+-- SOAL KE 3
+query apa yg digunakan untuk menampilkan semua mobil yg tersedia?
+
+-- SOAL KE 4
+query apa yg digunakan untuk menampilkan total pendapatan dari semua transaksi penyewaan?
+
+-- SOAL KE 5
+query apa yg digunakan untuk menampilkan mobil dgn harga sewa tertinggi per hari?
+
+-- SOAL KE 6
+query apa yg digunakan untuk menghapus mobil yg tidak tersedia lagi untuk disewa?
+
+-- SOAL KE 7
+query apa yg digunakan untuk memperbarui harga sewa semua mobil dgn menaikkan 5%?
+
+-- SOAL KE 8
+query apa yg digunakan untuk ?
+
+-- SOAL KE 9
+query apa yg digunakan untuk memperbarui tipe mobil dari "honda jazz" jadi "sedan"?
+
+-- SOAL KE 10
+query apa yg digunakan untuk ?

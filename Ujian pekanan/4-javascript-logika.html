@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .d-none{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+        <button class="nyala">on</button>
+        <img src="mati.gif" alt="" class="off">
+        <img src="nyala.gif" alt="" class="on d-none">
+        <button class="mati">off</button>
+    <script>
+        // buat tombol mati dan nyala
+
+        let nyala = document.querySelector(".nyala")
+        let mati = document.querySelector(".mati")
+
+        nyala.addEventListener("click", function(){
+            document.querySelector(".on").classList.remove("d-none")
+            document.querySelector(".off").classList.add("d-none")
+        })
+
+        mati.addEventListener("click", function(){
+            document.querySelector(".off").classList.remove("d-none")
+            document.querySelector(".on").classList.add("d-none")
+        })
+    </script>
+</body>
+</html>

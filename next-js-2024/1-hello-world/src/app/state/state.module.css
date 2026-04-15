@@ -1,0 +1,20 @@
+.section_state{
+    padding: 25px;
+    text-align: center;
+    background-color: darkblue;
+    color: white;
+}
+.btn_add{
+    background-color: darkcyan;
+    color: white;
+    border: 0;
+    padding: 5px 25px;
+    border-radius: 4px;
+}
+.btn_remove{
+    background-color: red;
+    color: white;
+    border: 0;
+    padding: 5px 25px;
+    border-radius: 4px;
+}

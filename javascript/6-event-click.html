@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .biru{
+            background-color: blue;
+            width: 220px;
+            height: 220px;
+            margin-bottom: 10px;
+        }
+        button{
+            background-color: green;
+            border: 0;
+            color: white;
+            padding: 10px 35px;
+        }
+    </style>
+</head>
+<body>
+    <div class="biru"></div>
+    <button class="bulat">Circle</button>
+    <button class="kotak">Square</button>
+    <script>
+        var tag_body = document.body
+        var tombol = document.querySelector(".bulat")
+        var tombol2 = document.querySelector(".kotak")
+        var kotak = document.querySelector(".biru")
+
+        tombol.addEventListener("click",function(){
+            kotak.style.borderRadius = "50%"
+        })
+        tombol2.addEventListener("click", function(){
+            kotak.style.borderRadius = "0"
+        })
+    </script>
+</body>
+</html>

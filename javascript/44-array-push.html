@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        button {
+            background-color: blue;
+            color: white;
+            border: 0;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>keranjang belanja</h1>
+    <button>add to cart</button>
+    <div id="output"></div>
+    <script>
+        // 1. deklarasi array kosong, karena pertama kali pasti kosong
+        let cart = []
+        
+        // 2. dapatkan elemen tombol
+        let output = document.getElementById("output")
+        let tombol = document.querySelector("button")
+
+        // 3. ketika tombol di klik 
+        tombol.addEventListener("click", function(){
+            // 4. tambahkan produk baru yang dibeli
+            const produk = `produk item: ${cart.length + 1}`
+
+            //  5. tambahkan produk yang dibeli ke keranjang
+            cart.push(produk)
+
+            // 6. output sebelumnya dihapus agar setelah di klik tombol belinya outputnya tidak redundant/double
+            output.innerHTML = ""
+
+            // 7. looping
+            cart.forEach(barang => {
+                // 8. barang elemn baru dgn tag bernama <P>
+
+                const itemElement = document.createElement("p")
+                // 9. mengisi content dgn nilai output dari variable barang
+                itemElement.textContent = barang
+                // 10.   tambahkan atau masukkan tag <p> tersebut kedalam tag div#output
+                output.appendChild(itemElement)
+            })
+        })
+    </script>
+</body>
+</html>
